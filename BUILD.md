@@ -1,6 +1,6 @@
 # 皇朝录像厅　｜　桦林，一九九七
 
-**独立室内样板，Apple Silicon 版**　·　[官网](https://yxl-lab.github.io/huangchao/)　·　[连续实机录像](qa/皇朝录像厅_实机漫游.mp4)　·　[考据](research/录像厅考据.md)　·　[测试结果](qa/迭代与验收.md)
+**独立室内样板，Apple Silicon 版**　·　[1.0.2 验证](qa/release/README.md)　·　[官网](https://yxl-lab.github.io/huangchao/)　·　[连续实机录像](qa/皇朝录像厅_实机漫游.mp4)　·　[考据](research/录像厅考据.md)　·　[1.0.1 存档](qa/迭代与验收.md)
 
 ### 第一次来
 
@@ -41,7 +41,7 @@
 
 常规开发只需 Godot 4.5.1。用编辑器导入 game/project.godot，等待导入完成即可按 F5。macOS 打包还要有 lipo、codesign、unzip 和匹配的模板。命令行工具、编辑器与导出模板不会自动安装。
 
-源码压缩包单独提供，不含已签名应用、编辑器、缓存和商业剧集画面。已带导入用全部模型与贴图，可以从导入步骤开始。在独立目录下可放在本级 tools，也可指定 GD、TEMPLATE、PY、BL、FF 的完整路径。工具来源为 [Godot 4.5.1 官方发布](https://github.com/godotengine/godot/releases/tag/4.5.1-stable)。使用 macOS universal 编辑器和同版导出包内 templates/macos.zip。核验文件见 tools。导出只使用发行版 arm64 部分。
+GitHub 发行页自动提供源码压缩包，不含已签名应用、编辑器、缓存和商业剧集画面。已带导入用全部模型与贴图，可以从导入步骤开始。在独立目录下可放在本级 tools，也可指定 GD、TEMPLATE、PY、BL、FF 的完整路径。工具来源为 [Godot 4.5.1 官方发布](https://github.com/godotengine/godot/releases/tag/4.5.1-stable)。使用 macOS universal 编辑器和同版导出包内 templates/macos.zip。核验文件见 tools。导出只使用发行版 arm64 部分。
 
 在仓库根目录打开 Bash，推荐 Python 3.12。制作印刷物另需 macOS 宋体、黑体和 iconutil。源 PNG、已有 WAV、金属和木材等纹理请保留。工具脚本不会联网下载素材。
 

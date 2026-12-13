@@ -9,7 +9,7 @@ if [ ! -f "$TEMPLATE" ]; then
   if [ -f "$file" ]; then unzip -p "$file" templates/macos.zip > "$TEMPLATE"; break; fi
  done
 fi
-if [ ! -s "$TEMPLATE" ]; then echo "缺少 Godot 4.5.1 导出模板，请参阅 README.md" >&2; exit 1; fi
+if [ ! -s "$TEMPLATE" ]; then echo "缺少 Godot 4.5.1 导出模板，请参阅 BUILD.md" >&2; exit 1; fi
 if [ "$(shasum -a 256 "$TEMPLATE" | cut -d' ' -f1)" != "$(cut -d' ' -f1 tools/template.sha256)" ]; then echo "导出模板摘要不匹配" >&2; exit 1; fi
 TARGET="${BUILD_DIR:-$ROOT/dist}/Huangchao.app"
 CONTENTS="$TARGET/Contents"

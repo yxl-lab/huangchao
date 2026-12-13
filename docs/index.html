@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>皇朝录像厅 ｜ 桦林，1997 · LOST WORLDS</title>
+<meta name="theme-color" content="#151613">
+<meta name="description" content="走进一九九七年秋天的皇朝录像厅。一款为 Apple Silicon Mac 制作的开源、离线、第一人称漫游应用。观看实机录像，比较 Godot 与 Blender 的同机位光影。">
+<meta property="og:title" content="皇朝录像厅 · 桦林，1997">
+<meta property="og:type" content="website"><meta property="og:url" content="https://yxl-lab.github.io/huangchao/">
+<meta property="og:image" content="https://yxl-lab.github.io/huangchao/media/share.jpg">
+<meta property="og:description" content="一间老录像厅，一台还在放映的电视。开源的 macOS 第一人称漫游。">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" href="media/hall.webp" as="image" fetchpriority="high">
+<link rel="preload" href="type/hall.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="hall.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.55v-2.15c-3.21.7-3.89-1.36-3.89-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.15.08 1.77 1.18 1.77 1.18 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.3-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.52-1.46.12-3.04 0 0 .97-.32 3.17 1.18a11.2 11.2 0 0 1 5.78 0c2.2-1.5 3.16-1.18 3.16-1.18.65 1.58.25 2.75.13 3.04.73.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.07.78 2.16v3.16c0 .31.21.66.8.55A11.5 11.5 0 0 0 12 .7"/></symbol>
+<symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.2 12.6c0-2 1.2-3.6 3-4.6-1-1.4-2.4-2.1-4.1-2.2-1.7-.2-3.4 1-4.2 1-1 0-2.3-1-3.9-.9-2 0-3.7 1.2-4.8 3C1 12.7 2.7 18.3 4.8 21c1 1.4 2 2.8 3.5 2.7 1.4 0 1.9-.8 3.7-.8 1.7 0 2.1.8 3.6.8 1.6 0 2.6-1.4 3.6-2.8.8-1.2 1.4-2.5 1.8-3.7-2-.8-3.8-2.5-3.8-4.6zm-2.8-8.5A5.6 5.6 0 0 0 15.8.2 5.9 5.9 0 0 0 12 2.1c-.9 1-1.6 2.4-1.5 3.8 1.5.1 2.9-.6 3.9-1.8z"/></symbol>
+<symbol id="arr" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="m7 4 13 8-13 8z"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+</defs></svg>
+<main>
+<section id="top" aria-label="皇朝录像厅">
+  <div class="stage"><img id="hero" src="media/hall.webp" alt="从放映厅后排望向显像管电视与瀑布壁画" fetchpriority="high"></div>
+  <header class="bound">
+    <a class="brand" href="#top"><img width="39" height="27" src="mark.svg" alt="">LOST WORLDS</a>
+    <nav aria-label="页面导航"><a href="#rooms">空间漫游</a><a href="#compare">渲染对照</a><a href="#download">下载</a></nav>
+    <a class="gh" href="https://github.com/yxl-lab/huangchao"><svg><use href="#gh"/></svg>GitHub<svg class="small"><use href="#out"/></svg></a>
+  </header>
+  <div class="bound intro">
+    <div class="kicker"><i></i>桦林　·　一九九七年秋</div>
+    <h1>皇朝录像厅</h1>
+    <p>坐到最后一排，听一听录像带转动的声音。</p>
+    <div class="actions">
+      <a class="btn" href="https://github.com/yxl-lab/huangchao/releases/latest/download/Huangchao-macOS-arm64.zip"><svg><use href="#apple"/></svg>下载 macOS 版</a>
+      <button class="watch" data-play><span><svg><use href="#play"/></svg></span>观看实机漫游 <b>01:26</b></button>
+    </div>
+  </div>
+  <div class="bound foothero">
+    <a href="#rooms" class="scroll"><svg><use href="#arr"/></svg>向下探索</a>
+    <div class="slide"><span id="heroLabel" aria-live="polite">放映厅</span><span id="now">01</span><em><i></i></em><span>05</span><button data-change="-1" aria-label="上一张实机画面"><svg><use href="#arr"/></svg></button><button data-change="1" aria-label="下一张实机画面"><svg><use href="#arr"/></svg></button></div>
+  </div>
+</section>
+<section id="rooms" class="chapter bound">
+  <div class="chapterhead"><div><div class="overline">01 <i></i> THE WALK</div><h2>从厅门到楼上</h2></div>
+  <p>推开木门，在长凳边坐一会儿。你可以调暗灯光，也可以循着楼梯上楼，打开窗前的收音机。没有任务，也没有时间限制。</p></div>
+  <div id="roomnav" class="tabs" aria-label="选择位置"></div>
+  <figure id="scene"><img src="media/entrance.webp" id="room" alt="木门上的红字招牌和贴报纸的玻璃窗" loading="lazy" width="1920" height="1080">
+  <button id="enlarge" aria-label="放大实机截图"><svg viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/></svg></button></figure>
+  <div class="caption"><p id="story" aria-live="polite"></p><a href="media/plan.svg" target="_blank" rel="noopener">查看两层平面图 <svg><use href="#out"/></svg></a></div>
+</section>
+<div class="darker">
+<section id="compare" class="chapter bound">
+  <div class="chapterhead"><div><div class="overline">02 <i></i> LIGHT &amp; DETAIL</div><h2>同一个机位，两种光影</h2></div>
+  <p>向左右拖动分界线，比较 Godot 的实机画面与 Blender 的离线渲染。切换到“带柜修正”，还能看到曾经穿过搁板的那一截墙。</p></div>
+  <div id="pairnav" class="tabs" aria-label="选择对照组"></div>
+  <div id="wipe" style="--pos:50%">
+    <img id="right" loading="lazy" src="media/hall.webp" alt="放映厅实机画面" width="1920" height="1080">
+    <img id="left" loading="lazy" src="media/cycles-hall.webp" alt="放映厅离线渲染" width="960" height="540">
+    <span class="tag tagl">Blender · Cycles</span><span class="tag tagr">Godot · 实机</span>
+    <div class="handle"><span>‹　›</span></div>
+    <input id="slider" aria-label="调整左右画面的分界线" type="range" min="0" max="100" value="50">
+  </div>
+  <div class="caption"><p id="contrast" aria-live="polite"></p><a href="https://github.com/yxl-lab/huangchao/blob/main/qa/iteration_log.md">修订记录 <svg><use href="#out"/></svg></a></div>
+</section>
+</div>
+<section class="chapter bound making">
+  <div class="still"><img src="media/tickets.webp" width="1920" height="1080" alt="柜台的两元票价牌、登记簿和录像带" loading="lazy"></div>
+  <div><div class="overline">03 <i></i> FIELD NOTES</div><h2>一张两元的晚场票</h2>
+  <p>柜台上摊着一本租借簿。后门两侧，一边摆着收录机，另一边是暖壶和小电视。墙裙、折椅、帘子和瀑布画的关系，取自《漫长的季节》的公开画面。</p>
+  <p>这是一项独立的空间创作。二楼住处、楼梯走向、票价和片单均为推演。电视上的《潮声》是引擎实时绘制的海面与灯塔。</p>
+  <a class="textlink" href="https://github.com/yxl-lab/huangchao/blob/main/research/录像厅考据.md">阅读场景考据 <svg><use href="#out"/></svg></a></div>
+</section>
+<section id="download" class="darker">
+  <div class="chapter bound">
+    <div class="overline">04 <i></i> MACOS</div><h2>走进皇朝录像厅</h2>
+    <p>Apple Silicon · macOS 13 或更新版本 · 支持离线漫游</p>
+    <div class="actions"><a class="btn" href="https://github.com/yxl-lab/huangchao/releases/latest/download/Huangchao-macOS-arm64.zip"><svg><use href="#apple"/></svg>下载 macOS 版</a><a class="textlink" href="https://github.com/yxl-lab/huangchao/releases/latest">发行说明与校验值 <svg><use href="#out"/></svg></a></div>
+    <p class="note">应用使用本地签名，未经 Apple 公证。首次启动可能出现系统安全提示。请核对来源和校验值。</p>
+    <div class="keys"><span><kbd>WASD</kbd> 行走</span><span><kbd>鼠标</kbd> 环顾</span><span><kbd>E</kbd> 交互</span><span><kbd>空格</kbd> 坐下</span><span><kbd>T</kbd> 自动漫游</span><span><kbd>Esc</kbd> 菜单</span></div>
+  </div>
+</section>
+</main>
+<footer class="bound"><a class="brand" href="#top"><img width="34" height="23" src="mark.svg" alt="">LOST WORLDS</a><span>CASE 03　 /　 桦林，1997</span><a href="https://github.com/yxl-lab/huangchao">GitHub <svg class="small"><use href="#out"/></svg></a></footer>
+<dialog id="theater" aria-label="实机漫游"><div class="bar"><span>皇朝录像厅　 /　 实机漫游</span><button class="exit" aria-label="关闭录像"><svg><use href="#close"/></svg></button></div><video src="media/walk.mp4" controls playsinline preload="none" poster="media/hall.webp"></video><div id="chapterlinks"></div></dialog>
+<dialog id="full" aria-label="查看大图"><div class="bar"><span id="fulltitle"></span><button class="exit" aria-label="关闭大图"><svg><use href="#close"/></svg></button></div><img id="fullimg" alt="实机大图"></dialog>
+</body>
+</html>

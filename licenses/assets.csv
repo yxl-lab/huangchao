@@ -1,0 +1,153 @@
+﻿路径,使用范围,来源类别,作者工具或项目链接,原始链接,字节,SHA256
+assets/Huangchao.icns,应用图标,原创图标,src/prints.py,,179067,3e4333a625ca77f0b29adadc07f672af1d0147f7c0dfb6cde07634b66ccdfea3
+assets/pbr/chinese_hackberry_bark.json,材料索引,Poly Haven 元数据,https://polyhaven.com/a/chinese_hackberry_bark,https://api.polyhaven.com/files/chinese_hackberry_bark,29258,0e663f6bf2f1c239e13a9757652ab19fa1f5194cf198878fe9afbab5ebe9d7d6
+assets/pbr/concrete_floor_worn_02.json,材料索引,Poly Haven 元数据,https://polyhaven.com/a/concrete_floor_worn_02,https://api.polyhaven.com/files/concrete_floor_worn_02,29235,0d7b03b5bddd62547a7efa712990519427e68bb970e8c802342b6c3ee0fe8bc8
+assets/pbr/concrete_wall_004.json,材料索引,Poly Haven 元数据,https://polyhaven.com/a/concrete_wall_004,https://api.polyhaven.com/files/concrete_wall_004,27551,0e62a3075cda02eccb7c2e2e47e57e86315a60f6bea084c86a4c9c6cf05640e8
+assets/pbr/corrugated_iron_02.json,材料索引,Poly Haven 元数据,https://polyhaven.com/a/corrugated_iron_02,https://api.polyhaven.com/files/corrugated_iron_02,39860,755363e3b2e3b3b043e3aaa1aec34b227d7cbb106a455e6fc44d9c0ffd9deccd
+assets/pbr/cracked_concrete_02.json,材料索引,Poly Haven 元数据,https://polyhaven.com/a/cracked_concrete_02,https://api.polyhaven.com/files/cracked_concrete_02,35390,7985f0e0b74407e16a796dcedba694624f92b08cc51680f32404716c066aaa69
+assets/pbr/denim_fabric_05.json,未选用索引,Poly Haven 元数据,https://polyhaven.com/a/denim_fabric_05,https://api.polyhaven.com/files/denim_fabric_05,43776,da215cda8318ae6a7a9d55e68ed022ec55709c516ce24c9a38c8a044bb4b4904
+assets/pbr/factory_brick.json,材料索引,Poly Haven 元数据,https://polyhaven.com/a/factory_brick,https://api.polyhaven.com/files/factory_brick,28326,ae80a256709538962016fffe42fb601a3e40c16cbd105f2d39f1765072238704
+assets/pbr/fine_grained_wood.json,未选用索引,Poly Haven 元数据,https://polyhaven.com/a/fine_grained_wood,https://api.polyhaven.com/files/fine_grained_wood,23631,e8a6525e7ac57d511ca234e995be9680fcca1a4a49332790b98f9dd3626bf4c3
+assets/pbr/gravel_floor_02.json,材料索引,Poly Haven 元数据,https://polyhaven.com/a/gravel_floor_02,https://api.polyhaven.com/files/gravel_floor_02,26901,83629de0e9ea884ee2bf57c44fd6dafe6a9e45ea3095ca057bdaf4b6eb768481
+assets/pbr/green_metal_rust.json,材料索引,Poly Haven 元数据,https://polyhaven.com/a/green_metal_rust,https://api.polyhaven.com/files/green_metal_rust,31440,da9f6888e689091847db9bc301926e46760a22e4c477793a87d5d9c677d2f921
+assets/pbr/metal_plate.json,材料索引,Poly Haven 元数据,https://polyhaven.com/a/metal_plate,https://api.polyhaven.com/files/metal_plate,33163,6a67dcc408c32005533f935e37a4796d60f46ec4e1e7b6147746c2f280602e13
+assets/pbr/park_dirt.json,材料索引,Poly Haven 元数据,https://polyhaven.com/a/park_dirt,https://api.polyhaven.com/files/park_dirt,24888,27dc5c6a17e0083520f27eb81fbd9fcf11e0a78446db6fb8263bc5d236ad7531
+assets/pbr/plywood.json,材料索引,Poly Haven 元数据,https://polyhaven.com/a/plywood,https://api.polyhaven.com/files/plywood,22750,08dfbd1cdc21c10f20ca5bf7aa8fa25538605d255a992787204a5b8e2b239451
+assets/pbr/red_brick_03.json,材料索引,Poly Haven 元数据,https://polyhaven.com/a/red_brick_03,https://api.polyhaven.com/files/red_brick_03,29937,30bc50ce0b0b7e702cc481ee2d0783a2440d366f24fe6fb157d36accccdde504
+assets/pbr/rough_linen.json,材料索引,Poly Haven 元数据,https://polyhaven.com/a/rough_linen,https://api.polyhaven.com/files/rough_linen,45157,14d222418e4dbe1a0fc3e6bbf9776694474cac43fd531b5f77f8da819616cd49
+assets/pbr/white_plaster_02.json,材料索引,Poly Haven 元数据,https://polyhaven.com/a/white_plaster_02,https://api.polyhaven.com/files/white_plaster_02,33673,d25695d1a2a7ee4b3e6563bcb9c17dfe3d29a9b54e1e352555214b99c6803287
+assets/pbr/worn_asphalt.json,材料索引,Poly Haven 元数据,https://polyhaven.com/a/worn_asphalt,https://api.polyhaven.com/files/worn_asphalt,32480,c7cfc0daf0d19f950f65cae11d6a1b0ba9c0fe5e7ee874f05da5653850926585
+assets/signs/cinema.png,制作用源图,AI 生成原画,OpenAI ImageGen · 本次制作独立生成,,3341598,6ad2045ecbd209505d436253b2fd2e0a89e51af05021f99a9f4fb7f90ba80700
+assets/signs/falls.png,制作用源图,AI 生成原画,OpenAI ImageGen · 本次制作独立生成,,4245383,98870f84d3f37617f7bb7a616f3e4e7f26a164371c7c49117c7ea1dfabfda88f
+assets/signs/flora_autumn.png,制作用源图,桦林主工程程序图集,src/origins/flora_atlas.py,,1224355,661541204572bfaead5ba410f31ef61e28b9f3debbe515b543d8b6c552f3f6f1
+assets/signs/groundshade.png,制作用源图,程序烘焙,src/groundlight.py,,222409,92ce8bf10bfee20c8bae989a59b9cb73ca94587202feb80c3d3647bd1af842e2
+assets/signs/loft_bloom.png,制作用源图,原创绘制和排印,src/loft_art.py,,1091627,a9af44ea4bd098101e76c0aa79b5412cd4b3a91630c47027fceec73a7bf4ad90
+assets/signs/loft_calendar.png,制作用源图,原创绘制和排印,src/loft_art.py,,763391,91eff7cd0041f32c72aa96824546e96b405942d85da6acca01f60cd9a7b40cdd
+assets/signs/loft_linen.png,制作用源图,原创绘制和排印,src/loft_art.py,,255312,0da6a3912973bd48eea556f855238c72027d9db9b70dad68d7598ad64f73d85d
+assets/signs/loft_print.png,制作用源图,原创绘制和排印,src/loft_art.py,,1846651,cbb4c57c700fe991cb172f41b3d4e2626f723ce06964c931b7ab6407e45aff73
+assets/signs/loft_window.png,制作用源图,原创绘制和排印,src/loft_art.py,,266949,e9d240bc8006b06976c906574ae46840fb0ec0d4062fac6f519bce652f8fdaf0
+assets/signs/notice.png,制作用源图,原创绘制和排印,src/prints.py,,422592,35f846c8bd3c06170f027a6f4ef7693689f00da04f9739c6cd6b68d7ec247f75
+assets/signs/paper.png,制作用源图,原创绘制和排印,src/prints.py,,451560,7dbae67f311b35e115d40926c558516609598cbd78265ed05c7102d82791b9c8
+assets/signs/pool.png,制作用源图,原创绘制和排印,src/prints.py,,769599,bfa7748d42bac7695a3ae9b72be95a37b3978158041cc2056e2fd57d72785065
+assets/signs/sign0.png,制作用源图,原创绘制和排印,src/prints.py,,262631,fe181d34db4ad1f0d589118aaa8a3dcfe0f032e54cd49937f64d6a7c62382fde
+assets/signs/sign1.png,制作用源图,原创绘制和排印,src/prints.py,,342583,5a6c2f96ff838a4a5ff53b78768407f3f82d2c170506e1ab59d6d5ca3f47df0e
+assets/signs/sign10.png,制作用源图,原创绘制和排印,src/prints.py,,262074,65d1b4a1f8e4878b13597eab0b2d7e2eba8ed0a28da5bdcc843e1c7a59f7368c
+assets/signs/sign2.png,制作用源图,原创绘制和排印,src/prints.py,,267366,a4c3ac330be7929f45eea0c91049349270225917b488c19bae3c91e4ba0ab2f1
+assets/signs/sign3.png,制作用源图,原创绘制和排印,src/prints.py,,348360,2ebca15f82f4c3b6e722939c5ebf11f7d14cf0ccafd0cd20fbc9fb34fe6020f2
+assets/signs/sign4.png,制作用源图,原创绘制和排印,src/prints.py,,345296,f5c94691943fe5c5f9b081db2fff9b2c47fc2cd54a37284398a2be8a907e9e89
+assets/signs/sign5.png,制作用源图,原创绘制和排印,src/prints.py,,300108,cb77c909ee8ca5d09ff712b5dd99e758eee0b3058d354b57d7e5f047004236b2
+assets/signs/sign6.png,制作用源图,原创绘制和排印,src/prints.py,,258046,a7f2dbcabe2747fcbba1bf92f481739de605c73ef4e4b78ba0296b515695e859
+assets/signs/sign7.png,备用源图,原创绘制和排印,src/prints.py,,262050,705716023b12eef6103ea2fdda29fe14e7d1e651dac12e99f860eccbc993d25d
+assets/signs/sign8.png,备用源图,原创绘制和排印,src/prints.py,,247246,c0ce084e6d8b7aae7a35e23f66408c6505f54dea7d5aa170e382729071672bd5
+assets/signs/sign9.png,制作用源图,原创绘制和排印,src/prints.py,,267513,dc717e404a4fade492da42b9be068483db19981e509549055f06dd7a303fe5d7
+assets/signs/spines.png,备用源图,原创绘制和排印,src/prints.py,,1015440,24c332b2bb0256b8c8741762530bc684be38b8d4d8305e051d60dd7eac60784f
+assets/signs/uppershade.png,制作用源图,程序烘焙,src/groundlight.py,,102715,acbb09200e00d40bb295e3441322bd2a43cb8e5d04856faf6ce917c6b7d79907
+assets/signs/used_print.png,制作用源图,原创绘制和排印,src/used.py,,3767124,904095e5c904785267f5776c80af1ec393fea4a209ede0ad57df2ba4bfb6ce0f
+assets/signs/vshop_cover.png,制作用源图,原创绘制和排印,src/vshop_art.py,,6183048,eee93061339bf6433615f554b8a486565dfdc1cbaee323e69ec7385a8cdad9da
+assets/signs/vshop_ledger.png,制作用源图,原创绘制和排印,src/vshop_art.py,,2380078,4afeffa9e06b83dc8d0659fd6634b573e730406daa44c443cd3ef17bde781dc8
+assets/signs/vshop_marks.png,制作用源图,原创绘制和排印,src/vshop_art.py,,3890616,c207de750aa6515402b22e134f1692a326cd46ce454837ebac33ce4dbc499e61
+assets/signs/vshop_snack.png,制作用源图,原创绘制和排印,src/vshop_art.py,,2324797,95a5d52c9d23eef58e9a0ee6f0598def1c592b65f3ab1cf74ee0adfd8e3690a7
+assets/signs/vshop_spine.png,制作用源图,原创绘制和排印,src/vshop_art.py,,2344282,9fa476b11e1656543d62ef37da0cdbe800afe43165b9c157c60590627e9686e4
+blender/皇朝录像厅.blend,离线编辑工程,项目合成工程,src/scene.py,,84363579,e78f6a56093c0ad8c49a4835a21b3447be49f235170f4841b203e71c22c24fc2
+game/audio/click.wav,空间音频,桦林主工程原创合成,src/origins/audio.py,,15852,3f56acbe1b47bb6d55660c8cca2e9d6b4cbf3544f3e22e9d2e803a59101fcbbd
+game/audio/door.wav,空间音频,桦林主工程原创合成,src/origins/audio.py,,78124,fabcf8d1e7897dacff6fba3f45a330f6617e9a96b9056a3b6be4c076aef3c7bd
+game/audio/feature.wav,空间音频,原创合成,src/cinema_sound.py,,3072044,2fb07b092982dc0470202b28bf0c871a95ac542e230a4e6cf3281e281deea57e
+game/audio/hall.wav,空间音频,原创合成,src/cinema_sound.py,,2176044,57b2fc27643351680f6493ac0ba54e2bd58b4df94d82ecd661a22c17769482f3
+game/audio/radio.wav,空间音频,桦林主工程原创合成,src/origins/audio.py,,3520044,226f406045d3ad464e62f4b0bfe7e3e9ece39f203b66c3fcae58297ac6088eaf
+game/audio/rail.wav,空间音频,桦林主工程原创合成,src/origins/audio.py,,4864044,6b772ff69bbfe0b4fa939c03d877009aeedb81279d46ed9660ec0341500a9852
+game/audio/step.wav,空间音频,桦林主工程原创合成,src/origins/audio.py,,31212,0185dbf23a23be2f942b83faca7536bce4770e3f7186835a6ee466341a6091f3
+game/audio/step2.wav,空间音频,桦林主工程原创合成,src/origins/audio.py,,31212,ea5b7a6283a8647c68e4e3e90ae54cff03fd7bc4c83fa9c0d48bf3b1bcc706f9
+game/audio/step3.wav,空间音频,桦林主工程原创合成,src/origins/audio.py,,31212,172e82904d90fa18f1b211064073e410845227f41d68ba9818d48b729c72e7a3
+game/audio/step4.wav,空间音频,桦林主工程原创合成,src/origins/audio.py,,31212,81b4cb0ec77c847d4e9b3d91490c05b3b6a3277f8207d59ccb03a049b8d0eb8c
+game/audio/tape.wav,空间音频,原创合成,src/cinema_sound.py,,115244,2fe62259b4577a7892e12ea655f188854e18094bb021d4700c6235cad629978d
+game/audio/wind.wav,空间音频,桦林主工程原创合成,src/origins/audio.py,,3904044,c65a7fcaf2186e2a14283dff85f5c32fa63e7e19500afc1dd0982788313328f4
+game/film.gdshader,实时着色器,原创程序,手写着色器 · game/lighting.gd 调用,,2671,82a2864bc33ede0f9cb7e3d19b04086a771203588a439890435ab098ea995920
+game/fonts/HallSans.ttf,界面字体,OFL 1.1,src/fonts.py,https://github.com/google/fonts/tree/main/ofl/notosanssc,54980,af052ddb9e66d63ca5393f52ecfda0b4e1b1568c8b0f6426b4240dda36293f8d
+game/fonts/HallSerif.ttf,界面字体,OFL 1.1,src/fonts.py,https://github.com/google/fonts/tree/main/ofl/notoserifsc,74732,d1e0d4f057a77f085b65e6637452a029f6bb66171f363ce4ee077d1adee5ed45
+game/hall_data.json,楼层碰撞,原创几何数据,src/hall.py,,939,cbd7593342a609a0994eb0cee979376d75084ebcd4fb3f123db0b975a72bf14c
+game/launch.png,启动画面,原创绘制和排印,src/prints.py,,41467,beac5554f70a9cd233fae4cfe701f2057ae46258b56d7959844d2587526aee67
+game/models/brick.jpg,场景贴图,CC0,https://polyhaven.com/a/red_brick_03,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_brick_03/red_brick_03_diff_2k.jpg,2969950,c37ef11bb94a533d1c758c5c7d7199264e90f19b23946766c7c59aa189c11ff6
+game/models/brick2.jpg,备用贴图,CC0,https://polyhaven.com/a/factory_brick,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/factory_brick/factory_brick_diff_1k.jpg,1018112,3de1dbf92a786ce7785bac87447961f496404cb4f76dc80510f6e967e6577e6a
+game/models/brick2_n.jpg,备用贴图,CC0,https://polyhaven.com/a/factory_brick,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/factory_brick/factory_brick_nor_gl_1k.jpg,1057278,7bb81d1b359f260094faa6afc31454602a912b3aa7d8c08842680459ed3029fc
+game/models/brick2_r.jpg,备用贴图,CC0,https://polyhaven.com/a/factory_brick,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/factory_brick/factory_brick_rough_1k.jpg,942580,912c0aa1c82171c3989d517c24f74eb05e49d71374471c8f9782069cfe53a128
+game/models/brick_n.jpg,场景贴图,CC0,https://polyhaven.com/a/red_brick_03,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_brick_03/red_brick_03_nor_gl_2k.jpg,3684630,3bcb8714c450369915a9608a9e5318433a5e5df932184519bdbfd993dec16a9f
+game/models/brick_r.jpg,场景贴图,CC0,https://polyhaven.com/a/red_brick_03,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_brick_03/red_brick_03_rough_2k.jpg,1329161,54cbcc8acdbdfbc0a38407509ef72058ef5847b5713e689fa37ce9cc504c41c1
+game/models/cinema.png,场景贴图,AI 生成原画,OpenAI ImageGen · 本次制作独立生成,,3341598,6ad2045ecbd209505d436253b2fd2e0a89e51af05021f99a9f4fb7f90ba80700
+game/models/concrete.jpg,场景贴图,CC0,https://polyhaven.com/a/concrete_wall_004,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_004/concrete_wall_004_diff_1k.jpg,531968,446261c8d9ae49e5ca9858fe590a71a53cbd3c3b5fcf54f6adcc5c14a649c14f
+game/models/concrete_n.jpg,场景贴图,CC0,https://polyhaven.com/a/concrete_wall_004,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_004/concrete_wall_004_nor_gl_1k.jpg,993350,91fb0da4686d6735e6091974c235c0eefd26fd27840547cbfe03b1e6fcde3544
+game/models/concrete_r.jpg,场景贴图,CC0,https://polyhaven.com/a/concrete_wall_004,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_004/concrete_wall_004_rough_1k.jpg,233170,ca10ef32dd1cc81c87fbb6a711ede7fde317a4caa0b4f574cc8203b642c05d03
+game/models/fabric.jpg,场景贴图,CC0,https://polyhaven.com/a/rough_linen,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_linen/rough_linen_diff_1k.jpg,834458,8a3bb51a2f94349f837054350957ef59ee2f3116d5ae0e05200106c7cb696d0c
+game/models/fabric_n.jpg,场景贴图,CC0,https://polyhaven.com/a/rough_linen,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_linen/rough_linen_nor_gl_1k.jpg,915590,cdf4a57787920c787c750efc5f41701fdd925f32f5ca3d222024badbf05cc126
+game/models/fabric_r.jpg,场景贴图,CC0,https://polyhaven.com/a/rough_linen,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_linen/rough_linen_rough_1k.jpg,1083725,734ad6718841a6e296aacaa6e9ee2e1686eed5f62bb8d71c915c5605e162bcb4
+game/models/falls.png,场景贴图,AI 生成原画,OpenAI ImageGen · 本次制作独立生成,,4245383,98870f84d3f37617f7bb7a616f3e4e7f26a164371c7c49117c7ea1dfabfda88f
+game/models/floor.jpg,场景贴图,CC0,https://polyhaven.com/a/concrete_floor_worn_02,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_worn_02/concrete_floor_worn_02_diff_1k.jpg,708284,ff489f9196bb19d908981f4e9cde48f915a9860986b6718357c04e8a088bb744
+game/models/floor_n.jpg,场景贴图,CC0,https://polyhaven.com/a/concrete_floor_worn_02,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_worn_02/concrete_floor_worn_02_nor_gl_1k.jpg,1163338,9bfd5d33849043dc13d938b2901b51c2cfd03b4e9a87b52a629b86a8bdbe1dc7
+game/models/floor_r.jpg,场景贴图,CC0,https://polyhaven.com/a/concrete_floor_worn_02,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_worn_02/concrete_floor_worn_02_rough_1k.jpg,253558,3035395368dc4e1e23424f566bac0cb21326fa42a4a9af7031e5467d4ba42150
+game/models/flora_autumn.png,场景贴图,桦林主工程程序图集,src/origins/flora_atlas.py,,1224355,661541204572bfaead5ba410f31ef61e28b9f3debbe515b543d8b6c552f3f6f1
+game/models/gravel.jpg,备用贴图,CC0,https://polyhaven.com/a/gravel_floor_02,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_floor_02/gravel_floor_02_diff_1k.jpg,1240441,ac9874264762a9e8d337e684259d51dac41a012933f0d8013033fee7076383f3
+game/models/gravel_n.jpg,备用贴图,CC0,https://polyhaven.com/a/gravel_floor_02,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_floor_02/gravel_floor_02_nor_gl_1k.jpg,1545680,7db09804733f912bd120a1a3179bb867a01819ab9539a1c80eadfaff7e22509e
+game/models/gravel_r.jpg,备用贴图,CC0,https://polyhaven.com/a/gravel_floor_02,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_floor_02/gravel_floor_02_rough_1k.jpg,680926,5efe350a5e27408bf85c6aebdf725127d7ef064e2c4eaf888fc1a1744e2d7bb6
+game/models/green.jpg,场景贴图,CC0,https://polyhaven.com/a/green_metal_rust,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/green_metal_rust/green_metal_rust_diff_1k.jpg,212088,4509ab0cb1cf6bf9b9f970450a41f83ebd9bff178006deae568ff34b404856fc
+game/models/green_n.jpg,场景贴图,CC0,https://polyhaven.com/a/green_metal_rust,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/green_metal_rust/green_metal_rust_nor_gl_1k.jpg,121379,8ecb28b0ea4026b740ce492e3f606f61a76bdce1f78cb2e29287bf9a56c54a80
+game/models/green_r.jpg,场景贴图,CC0,https://polyhaven.com/a/green_metal_rust,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/green_metal_rust/green_metal_rust_rough_1k.jpg,124360,f214f22608dd75aa3e7b4da8bffac97c344cbacbc50f49ba0beb0236701a622c
+game/models/ground.jpg,备用贴图,CC0,https://polyhaven.com/a/park_dirt,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/park_dirt/park_dirt_diff_2k.jpg,4811059,b1eafefbd8cd3c5e295cc4bcfae743e552b029aff0cf89dd1c5b0abe43fb4223
+game/models/ground_n.jpg,备用贴图,CC0,https://polyhaven.com/a/park_dirt,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/park_dirt/park_dirt_nor_gl_2k.jpg,5146454,b6b454e10994ae9d44d1a450f1d26eab51955df3fb4fabf1f70ee2f1e02257c3
+game/models/ground_r.jpg,备用贴图,CC0,https://polyhaven.com/a/park_dirt,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/park_dirt/park_dirt_rough_2k.jpg,3243812,3ca9e011b484206367d584ef2176292fb4ffb40bb09f949945c347e6987633a5
+game/models/groundshade.png,着色器地面遮蔽,程序烘焙,src/groundlight.py,,222409,92ce8bf10bfee20c8bae989a59b9cb73ca94587202feb80c3d3647bd1af842e2
+game/models/hall.bin,场景导入,原创三维几何,src/hall.py,,22091432,9d57ffeb652445fb26fc0616a19a88c34d2bf6a1c4b4252eadfd46e4f7c0a5ba
+game/models/hall.gltf,场景导入,原创三维几何,src/hall.py,,308842,221f20afaf5b2d0a5721ac8e5bc4fc6ba11f6b60b3f68e8763cb7326bf2b8ef6
+game/models/iron.jpg,场景贴图,CC0,https://polyhaven.com/a/corrugated_iron_02,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/corrugated_iron_02/corrugated_iron_02_diff_1k.jpg,568492,7a7b43099d015c1b08ebb175da5965caeae44b86de65a727b3fffa20a7c69a93
+game/models/iron_n.jpg,场景贴图,CC0,https://polyhaven.com/a/corrugated_iron_02,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/corrugated_iron_02/corrugated_iron_02_nor_gl_1k.jpg,489773,9743c93668689c36a67e9c4dc8d6a0870fe91202f82dcdaf70ddc330c12f9ecb
+game/models/iron_r.jpg,场景贴图,CC0,https://polyhaven.com/a/corrugated_iron_02,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/corrugated_iron_02/corrugated_iron_02_rough_1k.jpg,793854,56ec8d8b04bac56b5d85ee2f35256b7b00d8c7a0ef13e6791cdabc5c05ed2f4b
+game/models/lane.jpg,场景贴图,CC0,https://polyhaven.com/a/cracked_concrete_02,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cracked_concrete_02/cracked_concrete_02_diff_2k.jpg,3845808,c4d4077206db61f8e22051b3d3b4fa73022d21f09436c6002be01a745251a71b
+game/models/lane_n.jpg,场景贴图,CC0,https://polyhaven.com/a/cracked_concrete_02,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cracked_concrete_02/cracked_concrete_02_nor_gl_2k.jpg,4210471,d79f72b2ed52cecf2d2a52a30017a76e75a4ba5ed50d017fab25e933c7ce5cdc
+game/models/lane_r.jpg,场景贴图,CC0,https://polyhaven.com/a/cracked_concrete_02,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cracked_concrete_02/cracked_concrete_02_rough_2k.jpg,1914691,81643b8d6c27ea1b6166dcb49c5a120c48bc46d4566674d4de97e58c1d9e7d40
+game/models/loft_bloom.png,场景贴图,原创绘制和排印,src/loft_art.py,,1091627,a9af44ea4bd098101e76c0aa79b5412cd4b3a91630c47027fceec73a7bf4ad90
+game/models/loft_calendar.png,场景贴图,原创绘制和排印,src/loft_art.py,,763391,91eff7cd0041f32c72aa96824546e96b405942d85da6acca01f60cd9a7b40cdd
+game/models/loft_linen.png,场景贴图,原创绘制和排印,src/loft_art.py,,255312,0da6a3912973bd48eea556f855238c72027d9db9b70dad68d7598ad64f73d85d
+game/models/loft_print.png,场景贴图,原创绘制和排印,src/loft_art.py,,1846651,cbb4c57c700fe991cb172f41b3d4e2626f723ce06964c931b7ab6407e45aff73
+game/models/loft_window.png,场景贴图,原创绘制和排印,src/loft_art.py,,266949,e9d240bc8006b06976c906574ae46840fb0ec0d4062fac6f519bce652f8fdaf0
+game/models/notice.png,场景贴图,原创绘制和排印,src/prints.py,,422592,35f846c8bd3c06170f027a6f4ef7693689f00da04f9739c6cd6b68d7ec247f75
+game/models/paper.png,场景贴图,原创绘制和排印,src/prints.py,,451560,7dbae67f311b35e115d40926c558516609598cbd78265ed05c7102d82791b9c8
+game/models/plaster.jpg,场景贴图,CC0,https://polyhaven.com/a/white_plaster_02,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_diff_1k.jpg,527219,a1ebbe091bd1ae93d2abd5de8d69f9003a8d0ee6532bcf9a87c2492c97051f23
+game/models/plaster_n.jpg,场景贴图,CC0,https://polyhaven.com/a/white_plaster_02,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_nor_gl_1k.jpg,652310,eb572ca3630d5bfde72e2601b1f02412da23ca005cd19384dced8690be4cb783
+game/models/plaster_r.jpg,场景贴图,CC0,https://polyhaven.com/a/white_plaster_02,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_rough_1k.jpg,295900,4ff1fe957cd161b07f721fe6c28a9459c8c2e8ec65627a26c16e483a07c80d85
+game/models/pool.png,场景贴图,原创绘制和排印,src/prints.py,,769599,bfa7748d42bac7695a3ae9b72be95a37b3978158041cc2056e2fd57d72785065
+game/models/rust.jpg,场景贴图,CC0,https://polyhaven.com/a/metal_plate,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_diff_1k.jpg,692234,c6b6739eac2c75ccc898e753d7833df24eafbdb9aa92fb6eabfb92abd1a680a5
+game/models/rust_n.jpg,场景贴图,CC0,https://polyhaven.com/a/metal_plate,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_nor_gl_1k.jpg,770307,994f851a84d52b51e97906021a1b7070ee6eac9a789fef041132268de47d8e6b
+game/models/rust_r.jpg,场景贴图,CC0,https://polyhaven.com/a/metal_plate,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_rough_1k.jpg,775206,756308485ce742a52831453c296452f48cf0adead7d85adfffd34c08dce23ec1
+game/models/sign0.png,场景贴图,原创绘制和排印,src/prints.py,,262631,fe181d34db4ad1f0d589118aaa8a3dcfe0f032e54cd49937f64d6a7c62382fde
+game/models/sign1.png,场景贴图,原创绘制和排印,src/prints.py,,342583,5a6c2f96ff838a4a5ff53b78768407f3f82d2c170506e1ab59d6d5ca3f47df0e
+game/models/sign10.png,场景贴图,原创绘制和排印,src/prints.py,,262074,65d1b4a1f8e4878b13597eab0b2d7e2eba8ed0a28da5bdcc843e1c7a59f7368c
+game/models/sign2.png,场景贴图,原创绘制和排印,src/prints.py,,267366,a4c3ac330be7929f45eea0c91049349270225917b488c19bae3c91e4ba0ab2f1
+game/models/sign3.png,场景贴图,原创绘制和排印,src/prints.py,,348360,2ebca15f82f4c3b6e722939c5ebf11f7d14cf0ccafd0cd20fbc9fb34fe6020f2
+game/models/sign4.png,场景贴图,原创绘制和排印,src/prints.py,,345296,f5c94691943fe5c5f9b081db2fff9b2c47fc2cd54a37284398a2be8a907e9e89
+game/models/sign5.png,场景贴图,原创绘制和排印,src/prints.py,,300108,cb77c909ee8ca5d09ff712b5dd99e758eee0b3058d354b57d7e5f047004236b2
+game/models/sign6.png,场景贴图,原创绘制和排印,src/prints.py,,258046,a7f2dbcabe2747fcbba1bf92f481739de605c73ef4e4b78ba0296b515695e859
+game/models/sign9.png,场景贴图,原创绘制和排印,src/prints.py,,267513,dc717e404a4fade492da42b9be068483db19981e509549055f06dd7a303fe5d7
+game/models/spines.png,备用贴图,原创绘制和排印,src/prints.py,,1015440,24c332b2bb0256b8c8741762530bc684be38b8d4d8305e051d60dd7eac60784f
+game/models/street.jpg,备用贴图,CC0,https://polyhaven.com/a/worn_asphalt,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/worn_asphalt/worn_asphalt_diff_2k.jpg,3573942,8313d3f8d25515d6ef0be59d461cdeb0feb484694eae385711ecf688c0afa4de
+game/models/street_n.jpg,备用贴图,CC0,https://polyhaven.com/a/worn_asphalt,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/worn_asphalt/worn_asphalt_nor_gl_2k.jpg,5863366,114db3391e7d74c03758b06c8af2901a2c9392cf4cb37e7a8a3254a3235ce63e
+game/models/street_r.jpg,备用贴图,CC0,https://polyhaven.com/a/worn_asphalt,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/worn_asphalt/worn_asphalt_rough_2k.jpg,1823718,71572c4d7f3b4f33bd45f2b25368b853101e58c85c826a7109bab851eb847a6a
+game/models/uppershade.png,着色器地面遮蔽,程序烘焙,src/groundlight.py,,102715,acbb09200e00d40bb295e3441322bd2a43cb8e5d04856faf6ce917c6b7d79907
+game/models/used_print.png,场景贴图,原创绘制和排印,src/used.py,,3767124,904095e5c904785267f5776c80af1ec393fea4a209ede0ad57df2ba4bfb6ce0f
+game/models/vshop_cover.png,场景贴图,原创绘制和排印,src/vshop_art.py,,6183048,eee93061339bf6433615f554b8a486565dfdc1cbaee323e69ec7385a8cdad9da
+game/models/vshop_ledger.png,场景贴图,原创绘制和排印,src/vshop_art.py,,2380078,4afeffa9e06b83dc8d0659fd6634b573e730406daa44c443cd3ef17bde781dc8
+game/models/vshop_marks.png,场景贴图,原创绘制和排印,src/vshop_art.py,,3890616,c207de750aa6515402b22e134f1692a326cd46ce454837ebac33ce4dbc499e61
+game/models/vshop_snack.png,场景贴图,原创绘制和排印,src/vshop_art.py,,2324797,95a5d52c9d23eef58e9a0ee6f0598def1c592b65f3ab1cf74ee0adfd8e3690a7
+game/models/vshop_spine.png,场景贴图,原创绘制和排印,src/vshop_art.py,,2344282,9fa476b11e1656543d62ef37da0cdbe800afe43165b9c157c60590627e9686e4
+game/models/wood.jpg,场景贴图,CC0,https://polyhaven.com/a/plywood,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plywood/plywood_diff_1k.jpg,882059,800905650fc6cab2fe7c77c41851f8ea89669f1287ad5ce67c48f435654c0af8
+game/models/wood_n.jpg,场景贴图,CC0,https://polyhaven.com/a/plywood,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plywood/plywood_nor_gl_1k.jpg,648222,a0d8459eb2586435790225440319586775c9b7dff8441062e077501fd0811e53
+game/models/wood_r.jpg,场景贴图,CC0,https://polyhaven.com/a/plywood,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plywood/plywood_rough_1k.jpg,729997,c4600551fa90bf1222de07b5d92e09456501f0449a4f315c203770bfcbd97aaf
+game/models/woodbark.jpg,场景贴图,CC0,https://polyhaven.com/a/chinese_hackberry_bark,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/chinese_hackberry_bark/chinese_hackberry_bark_diff_1k.jpg,1466689,dea0ece8e153a614331f51291eefdee71b8f5948395eecb40ffcd9aa67016913
+game/models/woodbark_n.jpg,场景贴图,CC0,https://polyhaven.com/a/chinese_hackberry_bark,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/chinese_hackberry_bark/chinese_hackberry_bark_nor_gl_1k.jpg,1699657,ae3f3ebb2fc36dd7eb714e78657c3f1bf1e7a67a921675cda2fd808c00fc0706
+game/models/woodbark_r.jpg,场景贴图,CC0,https://polyhaven.com/a/chinese_hackberry_bark,https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/chinese_hackberry_bark/chinese_hackberry_bark_rough_1k.jpg,306578,379c22a1fe743508413c6184bf05ab30da462270f12db865b9dffbedf0826062
+game/speck.gdshader,实时着色器,原创程序,手写着色器 · game/lighting.gd 调用,,380,7c3dcffd03229a47b4ce32cd359cbf3f346040eec431eed0c9c92a64a665b016
+game/tile.gdshader,实时着色器,原创程序,手写着色器 · game/lighting.gd 调用,,1194,4e1d8a7c8b4ad89f5435beedbe7d14382dde39f57b212f8983ea6811a3516e28
+game/tour.json,机位与导览,原创配置,手工配置 · game/main.gd 读取,,989,712aa3e268f6994bfd25cd7406ddc40fbb7949f62f60b0f5d81db8b2da904646
+game/upper.json,楼层碰撞,原创几何数据,src/hall.py,,692,17845f490207ea82e31af940b9ef355267cdf382a053e9eac2843b0ed8d72417
+game/views.json,机位与导览,原创配置,手工配置 · game/main.gd 读取,,668,ff5dbd5378580ca0a1d84ddbe41e7dc8c4b9a11bad464a433dd5a959195cf659
+src/origins/audio.py,参考源码,桦林主工程原创脚本,../src/audio.py,,16900,30d79bfa02168ebbb09da18026adad3a3f0ff0ae03d55db7b91cd93dbf4d2c32
+src/origins/flora_atlas.py,参考源码,桦林主工程原创脚本,../src/flora_atlas.py,,5716,e93a4e05053ef0c6a2470c51b76f4cab4d5b594314602111572304b9e313554a
+src/origins/materials.py,参考源码,桦林主工程原创脚本,../src/materials.py,,1351,9650b5fd6885c02961b7c164b3748f26f3e05582f9b033ec1ea09efa23ea1c31
+src/origins/requirements.txt,参考源码,构建依赖记录,../src/requirements.txt,,55,d8faa3713cd7b7de1d7c49de07dabc7c879a9a5789f064267ed8a925f24736d7

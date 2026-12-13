@@ -1,0 +1,18 @@
+[
+  {
+    "name": "fabric.jpg",
+    "original_md5": "663db789fb075462b685c1f740e58930",
+    "original_sha256": "04897d7611d7390ddf5b2c6f7273f448dfc48341fdbd1f4f207fa30b331d7f57",
+    "clean_sha256": "8a3bb51a2f94349f837054350957ef59ee2f3116d5ae0e05200106c7cb696d0c",
+    "original_bytes": 835801,
+    "clean_bytes": 834458
+  },
+  {
+    "name": "fabric_n.jpg",
+    "original_md5": "3350269a2e9c472aa406bd3cc1eaf2c8",
+    "original_sha256": "e2402166d1a489f7414814e69e1836ab672aa24e30bec2d41fea356f81687e53",
+    "clean_sha256": "cdf4a57787920c787c750efc5f41701fdd925f32f5ca3d222024badbf05cc126",
+    "original_bytes": 916843,
+    "clean_bytes": 915590
+  }
+]

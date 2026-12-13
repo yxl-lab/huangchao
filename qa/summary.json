@@ -1,0 +1,370 @@
+{
+  "art/before": {
+    "frames": 477,
+    "elapsed_s": 29.0045,
+    "fps": 16.45,
+    "low1": 7.08,
+    "median_ms": 61.19,
+    "p95_ms": 104.44,
+    "p99_ms": 135.717,
+    "max_ms": 149.505,
+    "over100": 41,
+    "calls": 1390,
+    "primitives": 1159235,
+    "forced_draws": 0
+  },
+  "endurance": {
+    "frames": 13709,
+    "elapsed_s": 602.0135,
+    "fps": 22.77,
+    "low1": 11.18,
+    "median_ms": 43.9,
+    "p95_ms": 65.788,
+    "p99_ms": 77.496,
+    "max_ms": 144.202,
+    "over100": 23,
+    "calls": 411,
+    "primitives": 277353,
+    "forced_draws": 0,
+    "peak_MiB": 1003.6,
+    "max_rss_MiB": 595.59,
+    "thermal_states": {
+      "0": 122
+    },
+    "sampled_rss_MiB": [
+      220.19,
+      158.3
+    ],
+    "scale": 1.0,
+    "cycles": 7,
+    "levels": {
+      "0": {
+        "frames": 7614,
+        "elapsed_s": 345.674,
+        "fps": 22.03,
+        "low1": 10.86,
+        "median_ms": 45.26,
+        "p95_ms": 67.069,
+        "p99_ms": 81.649,
+        "max_ms": 117.134,
+        "over100": 16,
+        "calls": 419,
+        "primitives": 303036,
+        "forced_draws": 0
+      },
+      "1": {
+        "frames": 2096,
+        "elapsed_s": 86.4975,
+        "fps": 24.23,
+        "low1": 10.22,
+        "median_ms": 40.34,
+        "p95_ms": 60.88,
+        "p99_ms": 75.575,
+        "max_ms": 144.202,
+        "over100": 7,
+        "calls": 389,
+        "primitives": 242597,
+        "forced_draws": 0
+      },
+      "2": {
+        "frames": 3999,
+        "elapsed_s": 169.842,
+        "fps": 23.55,
+        "low1": 13.07,
+        "median_ms": 43.06,
+        "p95_ms": 63.118,
+        "p99_ms": 73.273,
+        "max_ms": 88.629,
+        "over100": 0,
+        "calls": 408,
+        "primitives": 246671,
+        "forced_draws": 0
+      }
+    },
+    "slow_frames": [
+      {
+        "elapsed_s": "465.17355",
+        "frame_ms": "144.202",
+        "x": "7.032",
+        "y": "2.832",
+        "eye_z": "2.887",
+        "level": "1",
+        "waypoint": "14"
+      },
+      {
+        "elapsed_s": "295.03018",
+        "frame_ms": "125.757",
+        "x": "7.032",
+        "y": "2.843",
+        "eye_z": "2.895",
+        "level": "1",
+        "waypoint": "14"
+      },
+      {
+        "elapsed_s": "325.67855",
+        "frame_ms": "122.283",
+        "x": "7.034",
+        "y": "3.808",
+        "eye_z": "3.533",
+        "level": "1",
+        "waypoint": "25"
+      },
+      {
+        "elapsed_s": "454.49222",
+        "frame_ms": "117.134",
+        "x": "2.610",
+        "y": "2.520",
+        "eye_z": "1.580",
+        "level": "0",
+        "waypoint": "10"
+      },
+      {
+        "elapsed_s": "550.39520",
+        "frame_ms": "115.098",
+        "x": "7.032",
+        "y": "2.877",
+        "eye_z": "2.919",
+        "level": "1",
+        "waypoint": "14"
+      },
+      {
+        "elapsed_s": "581.09434",
+        "frame_ms": "112.702",
+        "x": "7.028",
+        "y": "3.833",
+        "eye_z": "3.553",
+        "level": "1",
+        "waypoint": "25"
+      },
+      {
+        "elapsed_s": "550.28010",
+        "frame_ms": "112.325",
+        "x": "7.032",
+        "y": "2.771",
+        "eye_z": "2.843",
+        "level": "1",
+        "waypoint": "14"
+      },
+      {
+        "elapsed_s": "79.64737",
+        "frame_ms": "112.202",
+        "x": "3.750",
+        "y": "2.220",
+        "eye_z": "1.580",
+        "level": "0",
+        "waypoint": "28"
+      },
+      {
+        "elapsed_s": "23.81883",
+        "frame_ms": "109.981",
+        "x": "3.750",
+        "y": "6.806",
+        "eye_z": "1.580",
+        "level": "0",
+        "waypoint": "8"
+      },
+      {
+        "elapsed_s": "504.55346",
+        "frame_ms": "109.445",
+        "x": "3.750",
+        "y": "2.220",
+        "eye_z": "1.580",
+        "level": "0",
+        "waypoint": "28"
+      }
+    ],
+    "first29": {
+      "frames": 753,
+      "elapsed_s": 29.0081,
+      "fps": 25.96,
+      "low1": 10.35,
+      "median_ms": 37.52,
+      "p95_ms": 61.441,
+      "p99_ms": 86.174,
+      "max_ms": 109.981,
+      "over100": 2,
+      "calls": 423,
+      "primitives": 316263,
+      "forced_draws": 0
+    },
+    "pass": false
+  },
+  "smooth": {
+    "frames": 3443,
+    "elapsed_s": 91.0123,
+    "fps": 37.83,
+    "low1": 19.6,
+    "median_ms": 26.12,
+    "p95_ms": 42.493,
+    "p99_ms": 48.106,
+    "max_ms": 58.125,
+    "over100": 0,
+    "calls": 149,
+    "primitives": 99098,
+    "forced_draws": 0,
+    "peak_MiB": 888.44,
+    "max_rss_MiB": 553.53,
+    "thermal_states": {
+      "0": 19
+    },
+    "sampled_rss_MiB": [
+      228.36,
+      149.53
+    ],
+    "scale": 0.71299999952316,
+    "cycles": 1,
+    "levels": {
+      "0": {
+        "frames": 2082,
+        "elapsed_s": 54.6054,
+        "fps": 38.13,
+        "low1": 19.27,
+        "median_ms": 25.05,
+        "p95_ms": 43.345,
+        "p99_ms": 49.403,
+        "max_ms": 58.125,
+        "over100": 0,
+        "calls": 152,
+        "primitives": 108017,
+        "forced_draws": 0
+      },
+      "1": {
+        "frames": 472,
+        "elapsed_s": 12.3327,
+        "fps": 38.27,
+        "low1": 19.34,
+        "median_ms": 26.5,
+        "p95_ms": 40.812,
+        "p99_ms": 48.582,
+        "max_ms": 56.972,
+        "over100": 0,
+        "calls": 131,
+        "primitives": 77427,
+        "forced_draws": 0
+      },
+      "2": {
+        "frames": 889,
+        "elapsed_s": 24.0742,
+        "fps": 36.93,
+        "low1": 21.09,
+        "median_ms": 27.83,
+        "p95_ms": 41.821,
+        "p99_ms": 46.479,
+        "max_ms": 48.222,
+        "over100": 0,
+        "calls": 152,
+        "primitives": 89717,
+        "forced_draws": 0
+      }
+    },
+    "slow_frames": [
+      {
+        "elapsed_s": "74.83391",
+        "frame_ms": "58.125",
+        "x": "7.030",
+        "y": "0.431",
+        "eye_z": "1.580",
+        "level": "0",
+        "waypoint": "26"
+      },
+      {
+        "elapsed_s": "17.82020",
+        "frame_ms": "57.661",
+        "x": "3.820",
+        "y": "6.869",
+        "eye_z": "1.580",
+        "level": "0",
+        "waypoint": "6"
+      },
+      {
+        "elapsed_s": "73.39419",
+        "frame_ms": "56.972",
+        "x": "7.031",
+        "y": "1.065",
+        "eye_z": "1.756",
+        "level": "1",
+        "waypoint": "26"
+      },
+      {
+        "elapsed_s": "14.01907",
+        "frame_ms": "56.509",
+        "x": "3.761",
+        "y": "10.714",
+        "eye_z": "1.580",
+        "level": "0",
+        "waypoint": "5"
+      },
+      {
+        "elapsed_s": "73.98316",
+        "frame_ms": "52.516",
+        "x": "7.030",
+        "y": "0.431",
+        "eye_z": "1.580",
+        "level": "0",
+        "waypoint": "26"
+      },
+      {
+        "elapsed_s": "76.43021",
+        "frame_ms": "52.459",
+        "x": "5.111",
+        "y": "0.454",
+        "eye_z": "1.580",
+        "level": "0",
+        "waypoint": "27"
+      },
+      {
+        "elapsed_s": "24.21441",
+        "frame_ms": "52.428",
+        "x": "3.763",
+        "y": "6.522",
+        "eye_z": "1.580",
+        "level": "0",
+        "waypoint": "9"
+      },
+      {
+        "elapsed_s": "67.69458",
+        "frame_ms": "52.413",
+        "x": "7.034",
+        "y": "5.896",
+        "eye_z": "4.899",
+        "level": "1",
+        "waypoint": "25"
+      },
+      {
+        "elapsed_s": "89.64915",
+        "frame_ms": "52.006",
+        "x": "3.820",
+        "y": "10.100",
+        "eye_z": "1.580",
+        "level": "0",
+        "waypoint": "1"
+      },
+      {
+        "elapsed_s": "24.39701",
+        "frame_ms": "51.536",
+        "x": "3.762",
+        "y": "6.297",
+        "eye_z": "1.580",
+        "level": "0",
+        "waypoint": "9"
+      }
+    ],
+    "first29": {
+      "frames": 1166,
+      "elapsed_s": 28.9949,
+      "fps": 40.21,
+      "low1": 19.26,
+      "median_ms": 21.08,
+      "p95_ms": 42.587,
+      "p99_ms": 49.6,
+      "max_ms": 57.661,
+      "over100": 0,
+      "calls": 151,
+      "primitives": 109795,
+      "forced_draws": 0
+    },
+    "pass": false
+  },
+  "pack_sha256": "57b4d38cd6dd3e2f4c46c66e61734700cd370deefdb0af64b7ca0e8046e90596",
+  "app_MiB": 272.4
+}

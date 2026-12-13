@@ -1,0 +1,69 @@
+WARNING: Metal does not support LOD bias for samplers.
+     at: sampler_create (drivers/metal/rendering_device_driver_metal.mm:771)
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+Metal 3.2 - Forward+ - Using Device #0: Apple - Apple M1 (Apple7)
+
+LIGHTS screen=true fans=2 doors=4 emissive=["sign5", "lampTube", "orangebulb", "LED", "amber"]
+BOOT Apple M1 (Apple7) (1920.0, 1080.0) scale 0.71299999952316 ["bench", "./qa/release_fast", "119", "fast"]
+START 2026-12-13T19:50:24 (1920.0, 1080.0)
+WAY 0 zone 0 (3.76, 7.52)
+WAY 1 zone 0 (3.82, 10.1)
+WAY 2 zone 0 (3.68, 12.49)
+WAY 3 zone 0 (3.767965, 12.77344)
+WAY 4 zone 0 (3.76, 11.49)
+WAY 5 zone 0 (3.762999, 8.461172)
+WAY 6 zone 0 (3.819363, 6.886804)
+WAY 7 zone 0 (5.32, 6.84)
+WAY 8 zone 0 (3.759145, 6.806199)
+WAY 9 zone 0 (3.750092, 4.371574)
+WAY 10 zone 0 (2.61198, 2.523215)
+WAY 11 zone 0 (3.62, 1.36)
+WAY 12 zone 0 (5.441934, 0.455007)
+WAY 13 zone 0 (7.03041, 0.429026)
+WAY 14 zone 1 (7.032, 3.4)
+WAY 15 zone 2 (7.032, 6.817999)
+WAY 16 zone 2 (5.084283, 6.511305)
+WAY 17 zone 2 (5.08, 4.1)
+WAY 18 zone 2 (4.709854, 3.967127)
+WAY 19 zone 2 (2.74, 3.896)
+WAY 20 zone 2 (2.661444, 2.20159)
+WAY 21 zone 2 (2.679952, 3.923527)
+WAY 22 zone 2 (5.06204, 4.218038)
+WAY 23 zone 2 (5.09, 6.57)
+WAY 24 zone 2 (7.01436, 6.780849)
+WAY 25 zone 1 (7.033943, 2.691897)
+WAY 26 zone 0 (7.03002, 0.442427)
+WAY 27 zone 0 (4.639304, 0.459939)
+WAY 28 zone 0 (3.755095, 2.209917)
+WAY 29 zone 0 (3.752, 5.874001)
+WAY 0 zone 0 (3.759908, 7.501043)
+WAY 1 zone 0 (3.82, 10.1)
+WAY 2 zone 0 (3.68, 12.49)
+WAY 3 zone 0 (3.764196, 12.7613)
+WAY 4 zone 0 (3.760066, 11.51)
+WAY 5 zone 0 (3.763, 8.46)
+WAY 6 zone 0 (3.82, 6.868999)
+WAY 7 zone 0 (5.315808, 6.840081)
+WAY 8 zone 0 (3.75, 6.806001)
+WAY 9 zone 0 (3.75, 4.347)
+WAY 10 zone 0 (2.611996, 2.5232)
+WAY 11 zone 0 (3.62, 1.36)
+END 119.009478 frames 2892 cycles 1 active true
+      128.27 real        11.34 user         4.68 sys
+           334184448  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               60801  page reclaims
+                7397  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   2  messages sent
+                   0  messages received
+                   0  signals received
+                1458  voluntary context switches
+              201112  involuntary context switches
+         56962171347  instructions retired
+         38845547593  cycles elapsed
+           785403520  peak memory footprint

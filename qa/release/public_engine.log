@@ -1,0 +1,38 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+Metal 3.2 - Forward+ - Using Device #0: Apple - Apple M1 (Apple7)
+
+LIGHTS screen=true fans=2 doors=4 emissive=["sign5", "lampTube", "orangebulb", "LED", "amber"]
+BOOT Apple M1 (Apple7) (1920.0, 1080.0) scale 1.0 ["bench", "./qa/public", "95"]
+WARNING: Metal does not support LOD bias for samplers.
+   at: sampler_create (drivers/metal/rendering_device_driver_metal.mm:771)
+START 2026-12-13T19:46:09 (1920.0, 1080.0)
+WAY 0 zone 0 (3.76, 7.52)
+WAY 1 zone 0 (3.819999, 10.1)
+WAY 2 zone 0 (3.681331, 12.46728)
+WAY 3 zone 0 (3.77, 12.78)
+WAY 4 zone 0 (3.76014, 11.50807)
+WAY 5 zone 0 (3.763, 8.459999)
+WAY 6 zone 0 (3.82, 6.868999)
+WAY 7 zone 0 (5.32, 6.84)
+WAY 8 zone 0 (3.750925, 6.806019)
+WAY 9 zone 0 (3.750007, 4.365316)
+WAY 10 zone 0 (2.61, 2.52)
+WAY 11 zone 0 (3.62, 1.36)
+WAY 12 zone 0 (5.45, 0.451)
+WAY 13 zone 0 (7.032001, 0.429)
+WAY 14 zone 1 (7.032001, 3.375448)
+WAY 15 zone 2 (7.032001, 6.818)
+WAY 16 zone 2 (5.076, 6.51)
+WAY 17 zone 2 (5.08, 4.1)
+WAY 18 zone 2 (4.69, 3.96)
+WAY 19 zone 2 (2.74, 3.896)
+WAY 20 zone 2 (2.662132, 2.216408)
+WAY 21 zone 2 (2.68, 3.928)
+WAY 22 zone 2 (5.085999, 4.221)
+WAY 23 zone 2 (5.09, 6.57)
+WAY 24 zone 2 (7.027871, 6.782328)
+WAY 25 zone 1 (7.034, 2.68)
+WAY 26 zone 0 (7.03, 0.431)
+WAY 27 zone 0 (4.631001, 0.46)
+WAY 28 zone 0 (3.75, 2.22)
+END 95.134336 frames 847 cycles 0 active true

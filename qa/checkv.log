@@ -1,0 +1,854 @@
+WorkerThreadPool: 8 threads, 2 max low-priority.
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+TextServer: Added interface "Dummy"
+TextServer: Added interface "ICU / HarfBuzz / Graphite (Built-in)"
+Unrecognized output string "misc2" in mapping:
+030000007e0500006920000001010000,Nintendo Switch 2 Pro Controller,a:b0,b:b1,back:b14,dpdown:b8,dpleft:b10,dpright:b9,dpup:b11,guide:b16,leftshoulder:b12,leftstick:b15,lefttrigger:b13,leftx:a0,lefty:a1~,misc1:b17,misc2:b20,paddle1:b18,paddle2:b19,rightshoulder:b4,rightstick:b7,righttrigger:b5,rightx:a2,righty:a3~,start:b6,x:b2,y:b3,platform:Mac OS X,
+SDL: Init OK!
+Devices:
+  #0: Apple Apple M1 (Apple7) - Supported, Integrated
+- Metal multiview supported:
+  max view count: 16
+  max instances: 4294967295
+Metal 3.2 - Forward+ - Using Device #0: Apple - Apple M1 (Apple7)
+Using "default" pen tablet driver...
+Shader 'CanvasSdfShaderRD' (group 0) SHA256: e3e36a196484fd7752bf3d5dca5d9ff7512a4e981b5f5f57e6f0a0fc50640721
+Loading cache for shader CanvasSdfShaderRD, variant 0
+Loading cache for shader CanvasSdfShaderRD, variant 1
+Loading cache for shader CanvasSdfShaderRD, variant 2
+Loading cache for shader CanvasSdfShaderRD, variant 3
+Loading cache for shader CanvasSdfShaderRD, variant 4
+Loading cache for shader CanvasSdfShaderRD, variant 5
+Shader 'SkeletonShaderRD' (group 0) SHA256: e0325885d3b45ea42d045525d1c732805f14a5a6cc4b6b67ce336626653e9573
+Loading cache for shader SkeletonShaderRD, variant 0
+Loading cache for shader SkeletonShaderRD, variant 1
+Shader 'SortShaderRD' (group 0) SHA256: ce9b4120b1d1a35c1bea19b12a6206dee2526af5e61fd4520555d6b447f15e34
+Loading cache for shader SortShaderRD, variant 0
+Loading cache for shader SortShaderRD, variant 1
+Loading cache for shader SortShaderRD, variant 2
+Shader 'ParticlesShaderRD' (group 0) SHA256: c77129ff51da9b8bd8037785c1a2afcdca1f25aa602d8d22c4973640d55305a4
+Loading cache for shader ParticlesShaderRD, variant 0
+Shader 'ParticlesCopyShaderRD' (group 0) SHA256: 76ee6b7648ff369a05e8340a639ce08c065370fd23e6d18634d522db1c3ac055
+Loading cache for shader ParticlesCopyShaderRD, variant 0
+Loading cache for shader ParticlesCopyShaderRD, variant 1
+Loading cache for shader ParticlesCopyShaderRD, variant 2
+Loading cache for shader ParticlesCopyShaderRD, variant 3
+Loading cache for shader ParticlesCopyShaderRD, variant 4
+Loading cache for shader ParticlesCopyShaderRD, variant 5
+Loading cache for shader ParticlesCopyShaderRD, variant 6
+Loading cache for shader ParticlesCopyShaderRD, variant 7
+Loading cache for shader ParticlesCopyShaderRD, variant 8
+Loading cache for shader ParticlesCopyShaderRD, variant 9
+Loading cache for shader ParticlesCopyShaderRD, variant 10
+Loading cache for shader ParticlesCopyShaderRD, variant 11
+Loading cache for shader ParticlesCopyShaderRD, variant 12
+Loading cache for shader ParticlesCopyShaderRD, variant 13
+Loading cache for shader ParticlesCopyShaderRD, variant 14
+Loading cache for shader ParticlesCopyShaderRD, variant 15
+Loading cache for shader ParticlesCopyShaderRD, variant 16
+Loading cache for shader ParticlesCopyShaderRD, variant 17
+Loading cache for shader ParticlesCopyShaderRD, variant 18
+Loading cache for shader ParticlesCopyShaderRD, variant 19
+Loading cache for shader ParticlesCopyShaderRD, variant 20
+Shader 'CanvasShaderRD' (group 0) SHA256: 8f73ea59600218c7f4a72f38f0a825d4b9edae392f00688807259ea2faf43974
+Loading cache for shader CanvasShaderRD, variant 0
+Loading cache for shader CanvasShaderRD, variant 1
+Loading cache for shader CanvasShaderRD, variant 2
+Loading cache for shader CanvasShaderRD, variant 3
+Loading cache for shader CanvasShaderRD, variant 4
+Loading cache for shader CanvasShaderRD, variant 5
+Shader 'CanvasOcclusionShaderRD' (group 0) SHA256: 2e1e40e085c85bd3960b7bad3be9bad88a3e02174708138d2eb3215933437ede
+Loading cache for shader CanvasOcclusionShaderRD, variant 0
+Loading cache for shader CanvasOcclusionShaderRD, variant 1
+Loading cache for shader CanvasOcclusionShaderRD, variant 2
+Loading cache for shader CanvasShaderRD, variant 0
+Loading cache for shader CanvasShaderRD, variant 1
+Loading cache for shader CanvasShaderRD, variant 2
+Loading cache for shader CanvasShaderRD, variant 3
+Loading cache for shader CanvasShaderRD, variant 4
+Loading cache for shader CanvasShaderRD, variant 5
+Loading cache for shader CanvasShaderRD, variant 0
+Loading cache for shader CanvasShaderRD, variant 1
+Loading cache for shader CanvasShaderRD, variant 2
+Loading cache for shader CanvasShaderRD, variant 3
+Loading cache for shader CanvasShaderRD, variant 4
+Loading cache for shader CanvasShaderRD, variant 5
+Shader 'ClusterRenderShaderRD' (group 0) SHA256: 5520632edde9dc7efc467666b1888d0f07fe10e4c2e113e68f1757bab97a847b
+Loading cache for shader ClusterRenderShaderRD, variant 0
+Loading cache for shader ClusterRenderShaderRD, variant 1
+Shader 'ClusterStoreShaderRD' (group 0) SHA256: 9ca626ebec243544ae7398e49713da5e69391ab29de1ced02b03e718a013c28f
+Loading cache for shader ClusterStoreShaderRD, variant 0
+Shader 'ClusterDebugShaderRD' (group 0) SHA256: 7253e84e6deaaf9cd1391aff49a754db31e162f9ecaf776485fde4bc31121aa6
+Loading cache for shader ClusterDebugShaderRD, variant 0
+Shader 'SceneForwardClusteredShaderRD' (group 0) SHA256: df8d1dbb6fb950c04bcc78fb1667a6eb52d604ac1f0317023833936c838ed75f
+Shader 'SceneForwardClusteredShaderRD' (group 1) SHA256: 6a184745fdc168cf1854f82e467b075c7754389099dd4260c7cfd820f974abb7
+Shader 'SceneForwardClusteredShaderRD' (group 2) SHA256: e54e15eb9546bd2ff28fdb8fc19e33bec138fb364a5418eb6d90e784252ee190
+Shader 'SceneForwardClusteredShaderRD' (group 3) SHA256: 210d14d006d21a3471e63300f334a93a8076f61ad1c3147dbd14466d95970249
+Loading cache for shader SceneForwardClusteredShaderRD, variant 0
+Loading cache for shader SceneForwardClusteredShaderRD, variant 1
+Loading cache for shader SceneForwardClusteredShaderRD, variant 2
+Loading cache for shader SceneForwardClusteredShaderRD, variant 3
+Loading cache for shader SceneForwardClusteredShaderRD, variant 4
+Loading cache for shader SceneForwardClusteredShaderRD, variant 5
+Loading cache for shader SceneForwardClusteredShaderRD, variant 6
+Loading cache for shader SceneForwardClusteredShaderRD, variant 7
+Loading cache for shader SceneForwardClusteredShaderRD, variant 0
+Loading cache for shader SceneForwardClusteredShaderRD, variant 1
+Loading cache for shader SceneForwardClusteredShaderRD, variant 2
+Loading cache for shader SceneForwardClusteredShaderRD, variant 3
+Loading cache for shader SceneForwardClusteredShaderRD, variant 4
+Loading cache for shader SceneForwardClusteredShaderRD, variant 5
+Loading cache for shader SceneForwardClusteredShaderRD, variant 6
+Loading cache for shader SceneForwardClusteredShaderRD, variant 7
+Loading cache for shader SceneForwardClusteredShaderRD, variant 0
+Loading cache for shader SceneForwardClusteredShaderRD, variant 1
+Loading cache for shader SceneForwardClusteredShaderRD, variant 2
+Loading cache for shader SceneForwardClusteredShaderRD, variant 3
+Loading cache for shader SceneForwardClusteredShaderRD, variant 4
+Loading cache for shader SceneForwardClusteredShaderRD, variant 5
+Loading cache for shader SceneForwardClusteredShaderRD, variant 6
+Loading cache for shader SceneForwardClusteredShaderRD, variant 7
+Shader 'BestFitNormalShaderRD' (group 0) SHA256: 8c748b5176971d04b037d61fe8ee9c0da50efc42fb21ff2f4fc11dbf138ac284
+Loading cache for shader BestFitNormalShaderRD, variant 0
+Shader 'IntegrateDfgShaderRD' (group 0) SHA256: 287328d7c084c243ad82ac05423c4a58662ea18582b5b369f3288be49e4a66d8
+Loading cache for shader IntegrateDfgShaderRD, variant 0
+Shader 'ResolveShaderRD' (group 0) SHA256: 5e0937d6a862fc03f2a42b11dd8fcc8ca9fa948bc51bc5504f3e3a92e954cc33
+Loading cache for shader ResolveShaderRD, variant 0
+Loading cache for shader ResolveShaderRD, variant 1
+Loading cache for shader ResolveShaderRD, variant 2
+Shader 'TaaResolveShaderRD' (group 0) SHA256: 8e863ed5b6e6cf5b67a722559308f90a5653d397bdedd8d8c2abe45a89893049
+Loading cache for shader TaaResolveShaderRD, variant 0
+Shader 'Fsr2DepthClipPassShaderRD' (group 0) SHA256: 4130c931008b9d81bce5757c91876fb1c64a992525002d1a9d24c756cdaeb55f
+Shader 'Fsr2ReconstructPreviousDepthPassShaderRD' (group 0) SHA256: 7ef7cdf239edd510c42b9e6ef2ca760f08ac92b57c6b2e5562cf430770b69d49
+Shader 'Fsr2LockPassShaderRD' (group 0) SHA256: 50c95f98dbda1ad902b8fac4668d32cbfc11a3e86b890460da50600750d6d636
+Shader 'Fsr2AccumulatePassShaderRD' (group 0) SHA256: acf7ce56f0f217fbe6fc54b42313d025af58be39a197ea6e6a9c10b1c03de903
+Shader 'Fsr2RcasPassShaderRD' (group 0) SHA256: 3f4d394a0080ce37da6dc5f05c36e082efc8f3a0a333428f23697d21a1e665cd
+Shader 'Fsr2ComputeLuminancePyramidPassShaderRD' (group 0) SHA256: 246789de2d6807e12325bb146b5b960cbec70a2119fe15f67d12c0a1d55213dd
+Shader 'Fsr2AutogenReactivePassShaderRD' (group 0) SHA256: ea81f3d2612452e92eebad3230c8885356cf352779194322ac0b390d949e0a9f
+Shader 'Fsr2TcrAutogenPassShaderRD' (group 0) SHA256: c6b965d8d141ea41ff88aa0df571ed29f4b8b5c974713f24b7fa44f23e3db020
+Shader 'SsEffectsDownsampleShaderRD' (group 0) SHA256: 47ce5b07a7399a4ea52ee0ba0ba0016f7c1b3429f72c2ef29b4382bf8f1d92e7
+Loading cache for shader SsEffectsDownsampleShaderRD, variant 0
+Loading cache for shader SsEffectsDownsampleShaderRD, variant 1
+Loading cache for shader SsEffectsDownsampleShaderRD, variant 2
+Loading cache for shader SsEffectsDownsampleShaderRD, variant 3
+Loading cache for shader SsEffectsDownsampleShaderRD, variant 4
+Loading cache for shader SsEffectsDownsampleShaderRD, variant 5
+Loading cache for shader SsEffectsDownsampleShaderRD, variant 6
+Shader 'SsilShaderRD' (group 0) SHA256: 335e8f9954286db1ee28430b2c9ef17fb01fb4bb8b74d688be9cec967dee41e6
+Loading cache for shader SsilShaderRD, variant 0
+Loading cache for shader SsilShaderRD, variant 1
+Loading cache for shader SsilShaderRD, variant 2
+Shader 'SsilImportanceMapShaderRD' (group 0) SHA256: 3d668b995f5f00c0cdb73fd8c13cd3bed37bf5f45c10621fcc2475eefd50a7bd
+Loading cache for shader SsilImportanceMapShaderRD, variant 0
+Loading cache for shader SsilImportanceMapShaderRD, variant 1
+Loading cache for shader SsilImportanceMapShaderRD, variant 2
+Shader 'SsilBlurShaderRD' (group 0) SHA256: 9d2d3e521c5d1601e636d8fc3e533a52362ad011112fde07a344fe3511cea943
+Loading cache for shader SsilBlurShaderRD, variant 0
+Loading cache for shader SsilBlurShaderRD, variant 1
+Loading cache for shader SsilBlurShaderRD, variant 2
+Shader 'SsilInterleaveShaderRD' (group 0) SHA256: 36d769d4532c446edf161d4b3d932557d4fad2904fda9c5f6861ae7fd162c9ee
+Loading cache for shader SsilInterleaveShaderRD, variant 0
+Loading cache for shader SsilInterleaveShaderRD, variant 1
+Loading cache for shader SsilInterleaveShaderRD, variant 2
+Shader 'SsaoShaderRD' (group 0) SHA256: 6831fded981ced729634af4cf4f5515538ff84cbb773c0d583873e29462e1080
+Loading cache for shader SsaoShaderRD, variant 0
+Loading cache for shader SsaoShaderRD, variant 1
+Loading cache for shader SsaoShaderRD, variant 2
+Shader 'SsaoImportanceMapShaderRD' (group 0) SHA256: fe84d24f104b577d6ae2183f611ddfa9ef6ba4834d972f00460c66aa67c6e788
+Loading cache for shader SsaoImportanceMapShaderRD, variant 0
+Loading cache for shader SsaoImportanceMapShaderRD, variant 1
+Loading cache for shader SsaoImportanceMapShaderRD, variant 2
+Shader 'SsaoBlurShaderRD' (group 0) SHA256: 4d3910b2d37af6bb5a68153677dd3f49c424b932871284ee1bb2e31936b31ca0
+Loading cache for shader SsaoBlurShaderRD, variant 0
+Loading cache for shader SsaoBlurShaderRD, variant 1
+Loading cache for shader SsaoBlurShaderRD, variant 2
+Shader 'SsaoInterleaveShaderRD' (group 0) SHA256: b804d0579b589636ca331298d9f8885e277e5fd8be1d20d4560044000a029a49
+Loading cache for shader SsaoInterleaveShaderRD, variant 0
+Loading cache for shader SsaoInterleaveShaderRD, variant 1
+Loading cache for shader SsaoInterleaveShaderRD, variant 2
+Shader 'ScreenSpaceReflectionScaleShaderRD' (group 0) SHA256: f028513910f44db288a6d0d7315df152a910214dd680426d7817a0db185bb512
+Loading cache for shader ScreenSpaceReflectionScaleShaderRD, variant 0
+Shader 'ScreenSpaceReflectionShaderRD' (group 0) SHA256: aa7798f702ec7502be62da736ef869c792a69bb4310d9a535e0b6596ad1c4c8f
+Loading cache for shader ScreenSpaceReflectionShaderRD, variant 0
+Loading cache for shader ScreenSpaceReflectionShaderRD, variant 1
+Shader 'ScreenSpaceReflectionFilterShaderRD' (group 0) SHA256: b8974626c582dd282d9ca1bd58b6ffeda45b41e5b160baa199088657ad7eca95
+Loading cache for shader ScreenSpaceReflectionFilterShaderRD, variant 0
+Loading cache for shader ScreenSpaceReflectionFilterShaderRD, variant 1
+Shader 'SubsurfaceScatteringShaderRD' (group 0) SHA256: cfc79a4166aa45746b6bfa4b2a3345978e68ace79a0a82ab13fdda9f32a7a0b0
+Loading cache for shader SubsurfaceScatteringShaderRD, variant 0
+Loading cache for shader SubsurfaceScatteringShaderRD, variant 1
+Loading cache for shader SubsurfaceScatteringShaderRD, variant 2
+Shader 'MotionVectorsStoreShaderRD' (group 0) SHA256: 05018280647fe1f752a156ae0d11f3a1a9841115e92e60702347a74051be9940
+Loading cache for shader MotionVectorsStoreShaderRD, variant 0
+Shader 'SkyShaderRD' (group 0) SHA256: 9c26bd5dc001c975a8ec36520d74f1e5aa9d8125c8172a160acf52f8ebf362f3
+Loading cache for shader SkyShaderRD, variant 0
+Loading cache for shader SkyShaderRD, variant 1
+Loading cache for shader SkyShaderRD, variant 2
+Loading cache for shader SkyShaderRD, variant 3
+Loading cache for shader SkyShaderRD, variant 4
+Loading cache for shader SkyShaderRD, variant 5
+Loading cache for shader SkyShaderRD, variant 0
+Loading cache for shader SkyShaderRD, variant 1
+Loading cache for shader SkyShaderRD, variant 2
+Loading cache for shader SkyShaderRD, variant 3
+Loading cache for shader SkyShaderRD, variant 4
+Loading cache for shader SkyShaderRD, variant 5
+Shader 'VoxelGiShaderRD' (group 0) SHA256: 3d7b0b0258a2977a47dc0a84db7cb49a5e1bfaa74053e42ffae7d3e87d48965f
+Loading cache for shader VoxelGiShaderRD, variant 0
+Loading cache for shader VoxelGiShaderRD, variant 1
+Loading cache for shader VoxelGiShaderRD, variant 2
+Loading cache for shader VoxelGiShaderRD, variant 3
+Loading cache for shader VoxelGiShaderRD, variant 4
+Loading cache for shader VoxelGiShaderRD, variant 5
+Loading cache for shader VoxelGiShaderRD, variant 6
+Loading cache for shader VoxelGiShaderRD, variant 7
+Shader 'VoxelGiDebugShaderRD' (group 0) SHA256: 49ee1e463ded1be1341dc6ee222f492cd9f8484aabe4cf39ca46f519abecbb6c
+Loading cache for shader VoxelGiDebugShaderRD, variant 0
+Loading cache for shader VoxelGiDebugShaderRD, variant 1
+Loading cache for shader VoxelGiDebugShaderRD, variant 2
+Loading cache for shader VoxelGiDebugShaderRD, variant 3
+Shader 'SdfgiPreprocessShaderRD' (group 0) SHA256: 60c77a38319fd7cc123270bcc0dfbdddd8f74e985d1907c08c726e3d4dbf7b06
+Loading cache for shader SdfgiPreprocessShaderRD, variant 0
+Loading cache for shader SdfgiPreprocessShaderRD, variant 1
+Loading cache for shader SdfgiPreprocessShaderRD, variant 2
+Loading cache for shader SdfgiPreprocessShaderRD, variant 3
+Loading cache for shader SdfgiPreprocessShaderRD, variant 4
+Loading cache for shader SdfgiPreprocessShaderRD, variant 5
+Loading cache for shader SdfgiPreprocessShaderRD, variant 6
+Loading cache for shader SdfgiPreprocessShaderRD, variant 7
+Loading cache for shader SdfgiPreprocessShaderRD, variant 8
+Shader 'SdfgiDirectLightShaderRD' (group 0) SHA256: a3474a0b60ebab5bb7010596e49cfb91bbfc3689c4df741b809ddc92e1fa90e9
+Loading cache for shader SdfgiDirectLightShaderRD, variant 0
+Loading cache for shader SdfgiDirectLightShaderRD, variant 1
+Shader 'SdfgiIntegrateShaderRD' (group 0) SHA256: 62e2ae895bf90996b40c48aeab6a59c24d27c6c843ef9ee94adf3f6de80b26ac
+Loading cache for shader SdfgiIntegrateShaderRD, variant 0
+Loading cache for shader SdfgiIntegrateShaderRD, variant 1
+Loading cache for shader SdfgiIntegrateShaderRD, variant 2
+Loading cache for shader SdfgiIntegrateShaderRD, variant 3
+Shader 'GiShaderRD' (group 0) SHA256: e4e3882307beba471cbf1d2ebf8ca49fedccbba528ef384e7d1e2461d14a71f0
+Shader 'GiShaderRD' (group 1) SHA256: 69ca96412569cbef4a05e515b55b5744ab10048a32a6d2fef2a7c2ad984c9155
+Loading cache for shader GiShaderRD, variant 0
+Loading cache for shader GiShaderRD, variant 1
+Loading cache for shader GiShaderRD, variant 2
+Loading cache for shader GiShaderRD, variant 3
+Loading cache for shader GiShaderRD, variant 4
+Shader 'SdfgiDebugShaderRD' (group 0) SHA256: 6de37bb5aa871af3d348d47b0cbfc09f6873bf5a2500f0cf9280e404ff4ce97b
+Loading cache for shader SdfgiDebugShaderRD, variant 0
+Shader 'SdfgiDebugProbesShaderRD' (group 0) SHA256: c25d7a81827da688487a69637d3e61ae9f31c125940f4fbf05b6de4a2c1e78a9
+Loading cache for shader SdfgiDebugProbesShaderRD, variant 0
+Loading cache for shader SdfgiDebugProbesShaderRD, variant 1
+Loading cache for shader SdfgiDebugProbesShaderRD, variant 2
+Loading cache for shader SdfgiDebugProbesShaderRD, variant 3
+Shader 'VolumetricFogShaderRD' (group 0) SHA256: 6120947dc0a3cd4bff5b217e63490686b128f0319aabd6f96d597268f68d60e3
+Shader 'VolumetricFogShaderRD' (group 1) SHA256: f44655a2103d6cb3b1d0a206e66c4427aca3de3b5de59f72bf7e08db5144f83c
+Shader 'VolumetricFogShaderRD' (group 2) SHA256: 963b90021bd602c144aa8f80b75ecdf64c2abe48940f55cf2f25f2deda808186
+Shader 'VolumetricFogShaderRD' (group 3) SHA256: 5929600387c20b3c1eead45ba7f6c87fde922e0e4f78f80366f58cdfb10e63f7
+Loading cache for shader VolumetricFogShaderRD, variant 0
+Shader 'VolumetricFogProcessShaderRD' (group 0) SHA256: 2749f17fe5049db6df987d401e0fb5a52692635224ca129e06c3d6e15dd2dc29
+Shader 'VolumetricFogProcessShaderRD' (group 1) SHA256: 8333ba62fcdf5c0ffe915641fe9faa88286844b2bb245d94b41eb48eca8e881d
+Shader 'VolumetricFogProcessShaderRD' (group 2) SHA256: 6b05211651f14a1593c8b3be3b5932c64a3beba37ce1e1649b4ea67ac36d3c47
+Shader 'VolumetricFogProcessShaderRD' (group 3) SHA256: 14fbd4a37cc30a2991dbfa525da8e6182def041c1eeaa20638fb2597e98f3c52
+Loading cache for shader VolumetricFogProcessShaderRD, variant 0
+Loading cache for shader VolumetricFogProcessShaderRD, variant 1
+Loading cache for shader VolumetricFogProcessShaderRD, variant 2
+Loading cache for shader VolumetricFogProcessShaderRD, variant 3
+Loading cache for shader VolumetricFogProcessShaderRD, variant 4
+Shader 'BokehDofShaderRD' (group 0) SHA256: 5a14c722b7cad6a5d1853b764825b687b8e8c26d08a7edef6f50a28c2a237b9c
+Loading cache for shader BokehDofShaderRD, variant 0
+Loading cache for shader BokehDofShaderRD, variant 1
+Loading cache for shader BokehDofShaderRD, variant 3
+Loading cache for shader BokehDofShaderRD, variant 5
+Loading cache for shader BokehDofShaderRD, variant 6
+Shader 'CopyShaderRD' (group 0) SHA256: 363226e4e754f4dd97b1000777a12a1e717a0202ef34a8bb5cbbee343880d1a3
+Loading cache for shader CopyShaderRD, variant 0
+Loading cache for shader CopyShaderRD, variant 1
+Loading cache for shader CopyShaderRD, variant 2
+Loading cache for shader CopyShaderRD, variant 3
+Loading cache for shader CopyShaderRD, variant 4
+Loading cache for shader CopyShaderRD, variant 5
+Loading cache for shader CopyShaderRD, variant 6
+Loading cache for shader CopyShaderRD, variant 7
+Loading cache for shader CopyShaderRD, variant 8
+Loading cache for shader CopyShaderRD, variant 9
+Loading cache for shader CopyShaderRD, variant 10
+Loading cache for shader CopyShaderRD, variant 11
+Loading cache for shader CopyShaderRD, variant 12
+Shader 'CopyToFbShaderRD' (group 0) SHA256: 0adebb67e6205ddab89bef68d0541718044b8408d301ef90fcc572ab1f1dc3c1
+Loading cache for shader CopyToFbShaderRD, variant 0
+Loading cache for shader CopyToFbShaderRD, variant 1
+Loading cache for shader CopyToFbShaderRD, variant 2
+Loading cache for shader CopyToFbShaderRD, variant 3
+Shader 'CubeToDpShaderRD' (group 0) SHA256: f3ba78a7ce282686c1bace415c6d4852f8b5df07fd90aff0139030354b9c53e6
+Loading cache for shader CubeToDpShaderRD, variant 0
+Shader 'CubemapDownsamplerShaderRD' (group 0) SHA256: 831be8c39044041b2e1da3b55ee6c2d5d5242c0c11326369eda23b7ae42ee04c
+Loading cache for shader CubemapDownsamplerShaderRD, variant 0
+Shader 'CubemapFilterShaderRD' (group 0) SHA256: 73d1b21cf27dc843bbcc28dc35d902623419ae7f0c17dba1d9c725d82959f576
+Loading cache for shader CubemapFilterShaderRD, variant 0
+Loading cache for shader CubemapFilterShaderRD, variant 1
+Loading cache for shader CubemapFilterShaderRD, variant 2
+Loading cache for shader CubemapFilterShaderRD, variant 3
+Shader 'CubemapRoughnessShaderRD' (group 0) SHA256: bb92ea060a11d89f9121ad84bf077cdf954f39a59c3cc78038611f19f3d94533
+Loading cache for shader CubemapRoughnessShaderRD, variant 0
+Shader 'SpecularMergeShaderRD' (group 0) SHA256: 99444119f03d2c92d5ab325e0fa261255c819d4cb4b019c0eaa369b2d0383a8f
+Loading cache for shader SpecularMergeShaderRD, variant 0
+Loading cache for shader SpecularMergeShaderRD, variant 1
+Loading cache for shader SpecularMergeShaderRD, variant 2
+Loading cache for shader SpecularMergeShaderRD, variant 3
+Shader 'ShadowFrustumShaderRD' (group 0) SHA256: 851c9007fbee11476e65c3cbb595c7113c7e98676c38d49b88056bdb1eb5904b
+Loading cache for shader ShadowFrustumShaderRD, variant 0
+Shader 'MotionVectorsShaderRD' (group 0) SHA256: e9ac9ae0667a399f458196d55204937c545356cd64ba755844d9c9943cffdc55
+Loading cache for shader MotionVectorsShaderRD, variant 0
+Shader 'LuminanceReduceShaderRD' (group 0) SHA256: 62fd065f2a03f76e82ff0efdd729b029811828e67b3dc62b0dd4c1b2a8eb2c23
+Loading cache for shader LuminanceReduceShaderRD, variant 0
+Loading cache for shader LuminanceReduceShaderRD, variant 1
+Loading cache for shader LuminanceReduceShaderRD, variant 2
+Shader 'SmaaEdgeDetectionShaderRD' (group 0) SHA256: e4c623cbbd80f252ca1afe76f478a818c89eb124cff6ca285865b0ba733f1f07
+Loading cache for shader SmaaEdgeDetectionShaderRD, variant 0
+Shader 'SmaaWeightCalculationShaderRD' (group 0) SHA256: 604beebafad6f83aaaead58113c3a3e5b0ed7a7c5605fd197dd952e3821b5878
+Loading cache for shader SmaaWeightCalculationShaderRD, variant 0
+Shader 'SmaaBlendingShaderRD' (group 0) SHA256: 9f3b4dcf01e8d340348bba93235fb3c9c13964b1e1bd23e7d59891cc9748a71c
+Loading cache for shader SmaaBlendingShaderRD, variant 0
+Shader 'TonemapShaderRD' (group 0) SHA256: 06d49e3e1e33f4e3f9069e4df65b734ffc54e7ad36b2b03be9c40766a30f7576
+Loading cache for shader TonemapShaderRD, variant 0
+Loading cache for shader TonemapShaderRD, variant 1
+Loading cache for shader TonemapShaderRD, variant 2
+Loading cache for shader TonemapShaderRD, variant 3
+Loading cache for shader TonemapShaderRD, variant 4
+Loading cache for shader TonemapShaderRD, variant 5
+Shader 'FsrUpscaleShaderRD' (group 0) SHA256: 0715ca028e84f0a9b6f91a4ac308d37a5c185438f466e254fac8b7377dc10759
+Loading cache for shader FsrUpscaleShaderRD, variant 0
+Loading cache for shader FsrUpscaleShaderRD, variant 1
+Shader 'BlitShaderRD' (group 0) SHA256: 25c59c709fcd7c8e69780f3edeaebc055b68c06b660c69bb43d8246614325591
+Loading cache for shader BlitShaderRD, variant 0
+Loading cache for shader BlitShaderRD, variant 1
+Loading cache for shader BlitShaderRD, variant 2
+Loading cache for shader BlitShaderRD, variant 3
+
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+TextServer: Primary interface set to: "ICU / HarfBuzz / Graphite (Built-in)".
+CORE API HASH: 937899573
+EDITOR API HASH: 1777164193
+SceneTreeFTI: traversal method DEFAULT
+Loaded system CA certificates
+Loading resource: res://main.tscn
+Loading resource: res://main.gd
+Loading resource: res://tile.gdshader
+Loading resource: res://film.gdshader
+Loading resource: res://models/hall.gltf
+Loading resource: res://.godot/imported/hall.gltf-c0051d71405c9571d2e05f219fed734a.scn
+Loading resource: res://models/concrete.jpg
+Loading resource: res://.godot/imported/concrete.jpg-c5d7c2bb770c2b34a97a097850af9d61.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/concrete_r.jpg
+Loading resource: res://.godot/imported/concrete_r.jpg-57295f6fad73436f9649c7dccfda6b7e.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/concrete_n.jpg
+Loading resource: res://.godot/imported/concrete_n.jpg-8a2a649f3ea6b659355de3e591c8998d.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/wood.jpg
+Loading resource: res://.godot/imported/wood.jpg-f4be7a2b10f56ea562f3e02e46b1509f.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/wood_r.jpg
+Loading resource: res://.godot/imported/wood_r.jpg-a465a5515c712b3626fa66e12b844016.ctex
+Loading resource: res://models/wood_n.jpg
+Loading resource: res://.godot/imported/wood_n.jpg-5490bdd8bbf1908533dbbd243ed401c4.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/plaster.jpg
+Loading resource: res://.godot/imported/plaster.jpg-1803067025bbd4623693a4b0e2e0356d.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/plaster_r.jpg
+Loading resource: res://.godot/imported/plaster_r.jpg-ca9039cc2e9660ecb2d4a97b2506ad39.ctex
+Loading resource: res://models/plaster_n.jpg
+Loading resource: res://.godot/imported/plaster_n.jpg-995edb9f02afa19b392efcc5319ca38e.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/sign5.png
+Loading resource: res://.godot/imported/sign5.png-41bea379fc38877c387989d637729260.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/cinema.png
+Loading resource: res://.godot/imported/cinema.png-aa12101a651099edecc7ba9471222ef3.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/notice.png
+Loading resource: res://.godot/imported/notice.png-20679d6af3bf6a1f3ebe5ddcd0987096.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/rust.jpg
+Loading resource: res://.godot/imported/rust.jpg-bcb208254327ae71853f6b01f4bff199.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/rust_r.jpg
+Loading resource: res://.godot/imported/rust_r.jpg-bf39b3705a7948937ee836b6d7f0bd9f.ctex
+Loading resource: res://models/rust_n.jpg
+Loading resource: res://.godot/imported/rust_n.jpg-5324e9ad21244b967f0da37b64f5db47.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/sign9.png
+Loading resource: res://.godot/imported/sign9.png-72cf3b6ea4e9f1b96d434436630ee23c.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/iron.jpg
+Loading resource: res://.godot/imported/iron.jpg-148d97995db1af953852aefe6e748116.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/iron_r.jpg
+Loading resource: res://.godot/imported/iron_r.jpg-7f615a98e874a55b74a52882834247d7.ctex
+Loading resource: res://models/iron_n.jpg
+Loading resource: res://.godot/imported/iron_n.jpg-c97f792a89eb19154ec7132c433d81c4.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/green.jpg
+Loading resource: res://.godot/imported/green.jpg-b47e7c6d4e6ca3b81b82971d738cfdcb.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/green_r.jpg
+Loading resource: res://.godot/imported/green_r.jpg-cd72cc7284329e9968d75eec03ace5ea.ctex
+Loading resource: res://models/green_n.jpg
+Loading resource: res://.godot/imported/green_n.jpg-1d70bfb0c8e69fc112d040d93b66a5ea.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/sign0.png
+Loading resource: res://.godot/imported/sign0.png-6ab1540ced0f885535a744357eec6dd0.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/sign1.png
+Loading resource: res://.godot/imported/sign1.png-ba80e184a67a4aa67a7175b06b3b2441.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/sign2.png
+Loading resource: res://.godot/imported/sign2.png-b7a01a7f0350ebb4fe3bcc0e64885c47.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/sign3.png
+Loading resource: res://.godot/imported/sign3.png-15d20dcc44c7a2db2db546d1a4c44992.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/sign4.png
+Loading resource: res://.godot/imported/sign4.png-4b9c1e60c0d061e8f382d7b6f872e2aa.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/paper.png
+Loading resource: res://.godot/imported/paper.png-36212d2d05889eba4b91eaa573476dd0.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/floor.jpg
+Loading resource: res://.godot/imported/floor.jpg-37dfe418fce72e17fe57e1c1285901b0.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/floor_r.jpg
+Loading resource: res://.godot/imported/floor_r.jpg-d6c7d83b9c60cba9c7e27782ee92c01d.ctex
+Loading resource: res://models/floor_n.jpg
+Loading resource: res://.godot/imported/floor_n.jpg-dbd2acfd6c443c45c47cf21cc5e9f8e8.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/sign6.png
+Loading resource: res://.godot/imported/sign6.png-47f4ad067a6021af6f60a21d3f413bcb.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/fabric.jpg
+Loading resource: res://.godot/imported/fabric.jpg-727e9609eaff5c44fa9f55269a3ecaec.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/fabric_r.jpg
+Loading resource: res://.godot/imported/fabric_r.jpg-7e86fd96104e8cae41daa6a845d8d042.ctex
+Loading resource: res://models/fabric_n.jpg
+Loading resource: res://.godot/imported/fabric_n.jpg-342b999ba0d5fe2ebe98abc14688c209.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/spines.png
+Loading resource: res://.godot/imported/spines.png-3fc7a3f58ff934d32fe4dea5439e36a2.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/pool.png
+Loading resource: res://.godot/imported/pool.png-c895129096bd53c1ab103000b72afdb8.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/falls.png
+Loading resource: res://.godot/imported/falls.png-57ecd83248f2fb87907bab6122ee395d.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/sign10.png
+Loading resource: res://.godot/imported/sign10.png-9649c60e4477b7685eb01c278c90b8a6.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/lane.jpg
+Loading resource: res://.godot/imported/lane.jpg-643e3618f2773cfb8ec4a68599b72a66.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/lane_r.jpg
+Loading resource: res://.godot/imported/lane_r.jpg-2935f56ff49633c5fb9d00923f22240a.ctex
+Loading resource: res://models/lane_n.jpg
+Loading resource: res://.godot/imported/lane_n.jpg-34cbd54d148d233cbabfbfa49d73e163.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/brick.jpg
+Loading resource: res://.godot/imported/brick.jpg-83edec1544738ccb8de6ad5cd8ae09c0.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/brick_r.jpg
+Loading resource: res://.godot/imported/brick_r.jpg-ed3f27cf3a4f7fac3feec245baff0b5e.ctex
+Loading resource: res://models/brick_n.jpg
+Loading resource: res://.godot/imported/brick_n.jpg-fc0f9b59b6cf3c874882e5e81859f157.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/woodbark.jpg
+Loading resource: res://.godot/imported/woodbark.jpg-4099e20bcf53ea9a607e1dc2705d068b.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/woodbark_r.jpg
+Loading resource: res://.godot/imported/woodbark_r.jpg-f90c87b73dcf563a440a946c6fbe4164.ctex
+Loading resource: res://models/woodbark_n.jpg
+Loading resource: res://.godot/imported/woodbark_n.jpg-28f04d23bd0188709b0e1d77a1065ba5.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/vshop_marks.png
+Loading resource: res://.godot/imported/vshop_marks.png-72a3ea877755fbb0ba19227e8312cfb5.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/vshop_snack.png
+Loading resource: res://.godot/imported/vshop_snack.png-b4a76360395599f85856e2ebb6400116.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/vshop_ledger.png
+Loading resource: res://.godot/imported/vshop_ledger.png-23f880da711be59e0bb30f581d299385.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/vshop_cover.png
+Loading resource: res://.godot/imported/vshop_cover.png-21ab3bcb550efc46ffa2fa6ec0fa16d2.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/vshop_spine.png
+Loading resource: res://.godot/imported/vshop_spine.png-a2cb03dba8465cb0eb144dc2edea3e8c.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/loft_window.png
+Loading resource: res://.godot/imported/loft_window.png-6f5bfc0a55fe2105bfce724f12c938e4.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/loft_linen.png
+Loading resource: res://.godot/imported/loft_linen.png-5a9c1e203e03a53a2189b610e7445653.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/loft_bloom.png
+Loading resource: res://.godot/imported/loft_bloom.png-97e5f4fce163a756e3a6088b7671bd14.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/loft_print.png
+Loading resource: res://.godot/imported/loft_print.png-3e0fd6477d55ab18d1feca7c8168e199.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading resource: res://models/loft_calendar.png
+Loading resource: res://.godot/imported/loft_calendar.png-9efbc18a029208c143bd2f6dd1e0157e.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:59)
+Loading cache for shader SceneForwardClusteredShaderRD, variant 0
+Loading cache for shader SceneForwardClusteredShaderRD, variant 1
+Loading cache for shader SceneForwardClusteredShaderRD, variant 2
+Loading cache for shader SceneForwardClusteredShaderRD, variant 3
+Loading cache for shader SceneForwardClusteredShaderRD, variant 4
+Loading cache for shader SceneForwardClusteredShaderRD, variant 5
+Loading cache for shader SceneForwardClusteredShaderRD, variant 6
+Loading cache for shader SceneForwardClusteredShaderRD, variant 7
+Loading cache for shader SceneForwardClusteredShaderRD, variant 0
+Loading cache for shader SceneForwardClusteredShaderRD, variant 1
+Loading cache for shader SceneForwardClusteredShaderRD, variant 2
+Loading cache for shader SceneForwardClusteredShaderRD, variant 3
+Loading cache for shader SceneForwardClusteredShaderRD, variant 4
+Loading cache for shader SceneForwardClusteredShaderRD, variant 5
+Loading cache for shader SceneForwardClusteredShaderRD, variant 6
+Loading cache for shader SceneForwardClusteredShaderRD, variant 7
+Loading cache for shader SceneForwardClusteredShaderRD, variant 0
+Loading cache for shader SceneForwardClusteredShaderRD, variant 1
+Loading cache for shader SceneForwardClusteredShaderRD, variant 2
+Loading cache for shader SceneForwardClusteredShaderRD, variant 3
+Loading cache for shader SceneForwardClusteredShaderRD, variant 4
+Loading cache for shader SceneForwardClusteredShaderRD, variant 5
+Loading cache for shader SceneForwardClusteredShaderRD, variant 6
+Loading cache for shader SceneForwardClusteredShaderRD, variant 7
+Loading cache for shader SkyShaderRD, variant 0
+Loading cache for shader SkyShaderRD, variant 1
+Loading cache for shader SkyShaderRD, variant 2
+Loading cache for shader SkyShaderRD, variant 3
+Loading cache for shader SkyShaderRD, variant 4
+Loading cache for shader SkyShaderRD, variant 5
+Shader cache miss for SceneForwardClusteredShaderRD/df8d1dbb6fb950c04bcc78fb1667a6eb52d604ac1f0317023833936c838ed75f/79e3da7152c05054b3c506b1ea511ae5daabb640
+Loading cache for shader SceneForwardClusteredShaderRD, variant 0
+Loading cache for shader SceneForwardClusteredShaderRD, variant 1
+Loading cache for shader SceneForwardClusteredShaderRD, variant 2
+Loading cache for shader SceneForwardClusteredShaderRD, variant 3
+Loading cache for shader SceneForwardClusteredShaderRD, variant 4
+Loading cache for shader SceneForwardClusteredShaderRD, variant 5
+Loading cache for shader SceneForwardClusteredShaderRD, variant 6
+Loading cache for shader SceneForwardClusteredShaderRD, variant 7
+Loading resource: res://models/groundshade.png
+Loading resource: res://.godot/imported/groundshade.png-2e8f560818ccc1e62175a866b0f9498e.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] floor_skin (res://lighting.gd:46)
+         [1] setup (res://lighting.gd:123)
+         [2] _ready (res://main.gd:62)
+Loading resource: res://models/uppershade.png
+Loading resource: res://.godot/imported/uppershade.png-314bcb1d21a2a3ad08cbcd0fe57a1dde.ctex
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2265)
+     GDScript backtrace (most recent call first):
+         [0] floor_skin (res://lighting.gd:46)
+         [1] setup (res://lighting.gd:123)
+         [2] _ready (res://main.gd:62)
+LIGHTS screen=true fans=2 doors=4 emissive=["sign5", "lampTube", "orangebulb", "LED", "amber"]
+Loading resource: res://audio/feature.wav
+Loading resource: res://.godot/imported/feature.wav-f2598d3260ddc90111032895b079bafd.sample
+Loading resource: res://audio/hall.wav
+Loading resource: res://.godot/imported/hall.wav-972a73a582ec95682463d6210627116e.sample
+Loading resource: res://audio/radio.wav
+Loading resource: res://.godot/imported/radio.wav-67ad8dec010586fde63db2ce54313d9f.sample
+Loading resource: res://audio/wind.wav
+Loading resource: res://.godot/imported/wind.wav-ab73a76a2a5c29a7edc9864f3cea3e56.sample
+Loading resource: res://audio/rail.wav
+Loading resource: res://.godot/imported/rail.wav-90ecc1745ef33995546b504d6c70887e.sample
+BOOT Apple M1 (Apple7) (1920.0, 1080.0) scale 1.0 ["check", "./qa/run"]
+Loading cache for shader SceneForwardClusteredShaderRD, variant 0
+Loading cache for shader SceneForwardClusteredShaderRD, variant 1
+Loading cache for shader SceneForwardClusteredShaderRD, variant 2
+Loading cache for shader SceneForwardClusteredShaderRD, variant 3
+Loading cache for shader SceneForwardClusteredShaderRD, variant 4
+Loading cache for shader SceneForwardClusteredShaderRD, variant 5
+Loading cache for shader SceneForwardClusteredShaderRD, variant 6
+Loading cache for shader SceneForwardClusteredShaderRD, variant 7
+Loading cache for shader SceneForwardClusteredShaderRD, variant 0
+Loading cache for shader SceneForwardClusteredShaderRD, variant 1
+Loading cache for shader SceneForwardClusteredShaderRD, variant 2
+Loading cache for shader SceneForwardClusteredShaderRD, variant 3
+Loading cache for shader SceneForwardClusteredShaderRD, variant 4
+Loading cache for shader SceneForwardClusteredShaderRD, variant 5
+Loading cache for shader SceneForwardClusteredShaderRD, variant 6
+Loading cache for shader SceneForwardClusteredShaderRD, variant 7
+Loading cache for shader SceneForwardClusteredShaderRD, variant 0
+Loading cache for shader SceneForwardClusteredShaderRD, variant 1
+Loading cache for shader SceneForwardClusteredShaderRD, variant 2
+Loading cache for shader SceneForwardClusteredShaderRD, variant 3
+Loading cache for shader SceneForwardClusteredShaderRD, variant 4
+Loading cache for shader SceneForwardClusteredShaderRD, variant 5
+Loading cache for shader SceneForwardClusteredShaderRD, variant 6
+Loading cache for shader SceneForwardClusteredShaderRD, variant 7
+Loading cache for shader SceneForwardClusteredShaderRD, variant 0
+Loading cache for shader SceneForwardClusteredShaderRD, variant 1
+Loading cache for shader SceneForwardClusteredShaderRD, variant 2
+Loading cache for shader SceneForwardClusteredShaderRD, variant 3
+Loading cache for shader SceneForwardClusteredShaderRD, variant 4
+Loading cache for shader SceneForwardClusteredShaderRD, variant 5
+Loading cache for shader SceneForwardClusteredShaderRD, variant 6
+Loading cache for shader SceneForwardClusteredShaderRD, variant 7
+Loading cache for shader SceneForwardClusteredShaderRD, variant 0
+Loading cache for shader SceneForwardClusteredShaderRD, variant 1
+Loading cache for shader SceneForwardClusteredShaderRD, variant 2
+Loading cache for shader SceneForwardClusteredShaderRD, variant 3
+Loading cache for shader SceneForwardClusteredShaderRD, variant 4
+Loading cache for shader SceneForwardClusteredShaderRD, variant 5
+Loading cache for shader SceneForwardClusteredShaderRD, variant 6
+Loading cache for shader SceneForwardClusteredShaderRD, variant 7
+WARNING: Metal does not support LOD bias for samplers.
+     at: sampler_create (drivers/metal/rendering_device_driver_metal.mm:771)
+PAUSE true
+RESUME true
+SIT true
+DIM true
+Loading resource: res://audio/door.wav
+Loading resource: res://.godot/imported/door.wav-1fd8a7c6c1529fce90de7b2743c87d51.sample
+ACTION entrance 正门 [false, true] false true false
+Loading resource: res://audio/click.wav
+Loading resource: res://.godot/imported/click.wav-fd13f10d6f727710e39f04648321cf68.sample
+ACTION radio 收音机 [false, false] true true false
+Loading resource: res://audio/tape.wav
+Loading resource: res://.godot/imported/tape.wav-f68f82ed0be8411d8d47d4b86d7fa26a.sample
+ACTION glass 电视 [false, false] false false false
+ACTION tapes 带柜 [false, false] false true true
+ACTION tickets 售票 [false, false] false true false
+WAY 0 zone 0 (3.76, 7.52)
+Loading resource: res://audio/step3.wav
+Loading resource: res://.godot/imported/step3.wav-9625a31f7c1898546dbf8667964e9b3f.sample
+Loading resource: res://audio/step4.wav
+Loading resource: res://.godot/imported/step4.wav-137ce7f56a6d83890dc536f891a81749.sample
+Loading resource: res://audio/step2.wav
+Loading resource: res://.godot/imported/step2.wav-48ce1b3755f74acff5a84c8ea9b65cfd.sample
+WAY 1 zone 0 (3.819518, 10.07929)
+Loading resource: res://audio/step.wav
+Loading resource: res://.godot/imported/step.wav-db89d92db8f4f1a9d8489a6edff36d59.sample
+WAY 2 zone 0 (3.680481, 12.4817)
+WAY 3 zone 0 (3.76878, 12.77594)
+WAY 4 zone 0 (3.760041, 11.49596)
+WAY 5 zone 0 (3.762985, 8.47511)
+WAY 6 zone 0 (3.819293, 6.888909)
+WAY 7 zone 0 (5.303314, 6.840544)
+WAY 8 zone 0 (3.767689, 6.806394)
+Loading resource: res://audio/door.wav
+Loading resource: res://.godot/imported/door.wav-1fd8a7c6c1529fce90de7b2743c87d51.sample
+WAY 9 zone 0 (3.750013, 4.348844)
+WAY 10 zone 0 (2.61247, 2.523963)
+Loading resource: res://audio/door.wav
+Loading resource: res://.godot/imported/door.wav-1fd8a7c6c1529fce90de7b2743c87d51.sample
+WAY 11 zone 0 (3.617735, 1.362617)
+WAY 12 zone 0 (5.428403, 0.461745)
+WAY 13 zone 0 (7.015275, 0.429341)
+WAY 14 zone 1 (7.031949, 3.390901)
+WAY 15 zone 2 (7.032, 6.816509)
+WAY 16 zone 2 (5.084559, 6.511342)
+WAY 17 zone 2 (5.080009, 4.104946)
+WAY 18 zone 2 (4.696068, 3.962255)
+WAY 19 zone 2 (2.751583, 3.896392)
+WAY 20 zone 2 (2.661913, 2.209171)
+WAY 21 zone 2 (2.679961, 3.924272)
+WAY 22 zone 2 (5.068261, 4.218812)
+WAY 23 zone 2 (5.0898, 6.548322)
+WAY 24 zone 2 (7.021372, 6.781476)
+WAY 25 zone 1 (7.033954, 2.695083)
+WAY 26 zone 0 (7.030039, 0.453485)
+WAY 27 zone 0 (4.649243, 0.45995)
+WAY 28 zone 0 (3.752397, 2.215309)
+Loading resource: res://audio/door.wav
+Loading resource: res://.godot/imported/door.wav-1fd8a7c6c1529fce90de7b2743c87d51.sample
+WAY 29 zone 0 (3.752003, 5.850503)
+WAY 0 zone 0 (3.759974, 7.51447)
+WAY 1 zone 0 (3.819985, 10.09935)
+WAY 2 zone 0 (3.680813, 12.47611)
+WAY 3 zone 0 (3.767323, 12.77088)
+WAY 4 zone 0 (3.760005, 11.4909)
+WAY 5 zone 0 (3.76299, 8.470053)
+WAY 6 zone 0 (3.819471, 6.883852)
+WAY 7 zone 0 (5.303633, 6.840478)
+WAY 8 zone 0 (3.768007, 6.8064)
+WAY 9 zone 0 (3.750014, 4.34885)
+WAY 10 zone 0 (2.612471, 2.523964)
+Loading resource: res://audio/door.wav
+Loading resource: res://.godot/imported/door.wav-1fd8a7c6c1529fce90de7b2743c87d51.sample
+WAY 11 zone 0 (3.617735, 1.362617)
+WAY 12 zone 0 (5.428403, 0.461745)
+WAY 13 zone 0 (7.015275, 0.429341)
+WAY 14 zone 1 (7.031949, 3.390901)
+WAY 15 zone 2 (7.032, 6.816509)
+WAY 16 zone 2 (5.084559, 6.511342)
+WAY 17 zone 2 (5.080009, 4.104946)
+WAY 18 zone 2 (4.696068, 3.962255)
+WAY 19 zone 2 (2.751583, 3.896392)
+WAY 20 zone 2 (2.661913, 2.209171)
+WAY 21 zone 2 (2.679961, 3.924272)
+WAY 22 zone 2 (5.068261, 4.218812)
+WAY 23 zone 2 (5.0898, 6.548322)
+WAY 24 zone 2 (7.021372, 6.781476)
+WAY 25 zone 1 (7.033954, 2.695083)
+WAY 26 zone 0 (7.030039, 0.453485)
+WAY 27 zone 0 (4.649243, 0.45995)
+WAY 28 zone 0 (3.752397, 2.215309)
+Loading resource: res://audio/door.wav
+Loading resource: res://.godot/imported/door.wav-1fd8a7c6c1529fce90de7b2743c87d51.sample
+WAY 29 zone 0 (3.752003, 5.850503)
+CHECK_END 2 true
+RESET (3.76, 7.52) legal true
+XR: Clearing primary interface
+XR: Removed interface "Native mobile"
+XR: Removed interface "OpenXR"

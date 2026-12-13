@@ -1,0 +1,59 @@
+WARNING: Metal does not support LOD bias for samplers.
+     at: sampler_create (drivers/metal/rendering_device_driver_metal.mm:771)
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+Metal 3.2 - Forward+ - Using Device #0: Apple - Apple M1 (Apple7)
+
+LIGHTS screen=true fans=2 doors=4 emissive=["sign5", "lampTube", "orangebulb", "LED", "amber"]
+BOOT Apple M1 (Apple7) (1920.0, 1080.0) scale 0.71299999952316 ["bench", "./qa/smooth", "91", "fast"]
+START 2026-12-13T04:08:22 (1920.0, 1080.0)
+WAY 0 zone 0 (3.76, 7.52)
+WAY 1 zone 0 (3.81975, 10.08923)
+WAY 2 zone 0 (3.68086, 12.47523)
+WAY 3 zone 0 (3.764837, 12.76235)
+WAY 4 zone 0 (3.760041, 11.50089)
+WAY 5 zone 0 (3.763, 8.46)
+WAY 6 zone 0 (3.82, 6.869)
+WAY 7 zone 0 (5.296677, 6.840451)
+WAY 8 zone 0 (3.765018, 6.806334)
+WAY 9 zone 0 (3.75, 4.347)
+WAY 10 zone 0 (2.616888, 2.531039)
+WAY 11 zone 0 (3.62, 1.36)
+WAY 12 zone 0 (5.430215, 0.460827)
+WAY 13 zone 0 (7.032, 0.429)
+WAY 14 zone 1 (7.032, 3.384986)
+WAY 15 zone 2 (7.032, 6.816692)
+WAY 16 zone 2 (5.07848, 6.510389)
+WAY 17 zone 2 (5.08, 4.1)
+WAY 18 zone 2 (4.69, 3.96)
+WAY 19 zone 2 (2.756736, 3.896549)
+WAY 20 zone 2 (2.661, 2.192)
+WAY 21 zone 2 (2.679951, 3.923531)
+WAY 22 zone 2 (5.082238, 4.220535)
+WAY 23 zone 2 (5.089943, 6.552723)
+WAY 24 zone 2 (7.034, 6.783)
+WAY 25 zone 1 (7.034, 2.70129)
+WAY 26 zone 0 (7.03, 0.431)
+WAY 27 zone 0 (4.631, 0.46)
+WAY 28 zone 0 (3.75, 2.22)
+WAY 29 zone 0 (3.75199, 5.856294)
+WAY 0 zone 0 (3.759984, 7.516718)
+WAY 1 zone 0 (3.82, 10.1)
+END 91.012337 frames 3443 cycles 1 active true
+       95.97 real        18.61 user         6.76 sys
+           580419584  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               49998  page reclaims
+                  50  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   2  messages sent
+                   0  messages received
+                   0  signals received
+                 627  voluntary context switches
+              217970  involuntary context switches
+         57634612273  instructions retired
+         41698049789  cycles elapsed
+           931598336  peak memory footprint

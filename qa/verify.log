@@ -1,0 +1,7 @@
+Huangchao.app: valid on disk
+Huangchao.app: satisfies its Designated Requirement
+No errors detected in compressed data of Huangchao-macOS-arm64.zip.
+./tmp/verify.NRv163/Huangchao.app: valid on disk
+./tmp/verify.NRv163/Huangchao.app: satisfies its Designated Requirement
+Non-fat file: ./tmp/verify.NRv163/Huangchao.app/Contents/MacOS/Huangchao is architecture: arm64
+Huangchao-macOS-arm64.zip: OK

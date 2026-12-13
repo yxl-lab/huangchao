@@ -1,0 +1,78 @@
+WARNING: Metal does not support LOD bias for samplers.
+     at: sampler_create (drivers/metal/rendering_device_driver_metal.mm:771)
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+Metal 3.2 - Forward+ - Using Device #0: Apple - Apple M1 (Apple7)
+
+LIGHTS screen=true fans=2 doors=4 emissive=["sign5", "lampTube", "orangebulb", "LED", "amber"]
+BOOT Apple M1 (Apple7) (1920.0, 1080.0) scale 1.0 ["check", "./tmp/portable.mUTKsg/qa/test"]
+PAUSE true
+RESUME true
+SIT true
+DIM true
+ACTION entrance 正门 [false, true] false true false
+ACTION radio 收音机 [false, false] true true false
+ACTION glass 电视 [false, false] false false false
+ACTION tapes 带柜 [false, false] false true true
+ACTION tickets 售票 [false, false] false true false
+WAY 0 zone 0 (3.76, 7.52)
+WAY 1 zone 0 (3.819518, 10.07929)
+WAY 2 zone 0 (3.680481, 12.4817)
+WAY 3 zone 0 (3.76878, 12.77594)
+WAY 4 zone 0 (3.760041, 11.49596)
+WAY 5 zone 0 (3.762985, 8.47511)
+WAY 6 zone 0 (3.819293, 6.888909)
+WAY 7 zone 0 (5.303314, 6.840544)
+WAY 8 zone 0 (3.767689, 6.806394)
+WAY 9 zone 0 (3.750013, 4.348844)
+WAY 10 zone 0 (2.61247, 2.523963)
+WAY 11 zone 0 (3.617735, 1.362617)
+WAY 12 zone 0 (5.428403, 0.461745)
+WAY 13 zone 0 (7.015275, 0.429341)
+WAY 14 zone 1 (7.031949, 3.390901)
+WAY 15 zone 2 (7.032, 6.816509)
+WAY 16 zone 2 (5.084559, 6.511342)
+WAY 17 zone 2 (5.080009, 4.104946)
+WAY 18 zone 2 (4.696068, 3.962255)
+WAY 19 zone 2 (2.751583, 3.896392)
+WAY 20 zone 2 (2.661913, 2.209171)
+WAY 21 zone 2 (2.679961, 3.924272)
+WAY 22 zone 2 (5.068261, 4.218812)
+WAY 23 zone 2 (5.0898, 6.548322)
+WAY 24 zone 2 (7.021372, 6.781476)
+WAY 25 zone 1 (7.033954, 2.695083)
+WAY 26 zone 0 (7.030039, 0.453485)
+WAY 27 zone 0 (4.649243, 0.45995)
+WAY 28 zone 0 (3.752397, 2.215309)
+WAY 29 zone 0 (3.752003, 5.850503)
+WAY 0 zone 0 (3.759974, 7.51447)
+WAY 1 zone 0 (3.819985, 10.09935)
+WAY 2 zone 0 (3.680813, 12.47611)
+WAY 3 zone 0 (3.767323, 12.77088)
+WAY 4 zone 0 (3.760005, 11.4909)
+WAY 5 zone 0 (3.76299, 8.470053)
+WAY 6 zone 0 (3.819471, 6.883852)
+WAY 7 zone 0 (5.303633, 6.840478)
+WAY 8 zone 0 (3.768007, 6.8064)
+WAY 9 zone 0 (3.750014, 4.34885)
+WAY 10 zone 0 (2.612471, 2.523964)
+WAY 11 zone 0 (3.617735, 1.362617)
+WAY 12 zone 0 (5.428403, 0.461745)
+WAY 13 zone 0 (7.015275, 0.429341)
+WAY 14 zone 1 (7.031949, 3.390901)
+WAY 15 zone 2 (7.032, 6.816509)
+WAY 16 zone 2 (5.084559, 6.511342)
+WAY 17 zone 2 (5.080009, 4.104946)
+WAY 18 zone 2 (4.696068, 3.962255)
+WAY 19 zone 2 (2.751583, 3.896392)
+WAY 20 zone 2 (2.661913, 2.209171)
+WAY 21 zone 2 (2.679961, 3.924272)
+WAY 22 zone 2 (5.068261, 4.218812)
+WAY 23 zone 2 (5.0898, 6.548322)
+WAY 24 zone 2 (7.021372, 6.781476)
+WAY 25 zone 1 (7.033954, 2.695083)
+WAY 26 zone 0 (7.030039, 0.453485)
+WAY 27 zone 0 (4.649243, 0.45995)
+WAY 28 zone 0 (3.752397, 2.215309)
+WAY 29 zone 0 (3.752003, 5.850503)
+CHECK_END 2 true
+RESET (3.76, 7.52) legal true

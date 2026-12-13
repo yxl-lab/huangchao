@@ -1,0 +1,35 @@
+Standalone copy ./tmp/portable.mUTKsg
+Step 1 / Asset hashes without parent project
+44 nodes, 141 materials, 59 glTF images
+150 records, 45 CC0 JPGs with local metadata only
+{'参考源码': 4, '场景导入': 2, '材料索引': 15, '未选用索引': 2, '场景贴图': 59, '备用贴图': 13, '制作用源图': 28, '备用源图': 3, '着色器地面遮蔽': 2, '启动画面': 1, '应用图标': 1, '空间音频': 12, '楼层碰撞': 2, '机位与导览': 2, '实时着色器': 3, '离线编辑工程': 1}
+Verified assets.csv
+Step 2 / Regenerate lettering, sound, model and import
+Playback_media 11348 triangles 13 surfaces [  4.4850774   0.7865    -13.955137 ] [  5.4397764   0.9187571 -13.525807 ]
+Playback_controls 1404 triangles 6 surfaces [  3.4295   0.205  -13.606 ] [  4.1425    0.886   -13.52559]
+Tea_used 3060 triangles 7 surfaces [  2.547    0.7865 -14.006 ] [ 5.89366   0.9817   -3.286214]
+15812 triangles 15 materials used_print.png
+open_case [ 4.71322 13.64661  0.7865 ] [ 4.9362  13.83282  0.91876]
+<lambda> [ 5.03844 13.53302  0.7865 ] [ 5.23949 13.66491  0.81237]
+spare [ 5.10341 13.81153  0.7865 ] [ 5.3329  13.95514  0.81659]
+remote [ 4.48508 13.52581  0.7865 ] [ 4.57692 13.70819  0.80933]
+hall     34.0s  RMS -25.00 dBFS  peak -10.92 dBFS  max100ms -22.19 dBFS  seam 0.003052 (0.81x local delta RMS)
+tape      1.8s  RMS -22.79 dBFS  peak -2.05 dBFS  max100ms -17.00 dBFS  seam 0.000000 (0.00x local delta RMS)
+feature  48.0s  RMS -22.00 dBFS  peak -5.26 dBFS  max100ms -13.04 dBFS  seam 0.002075 (0.70x local delta RMS)
+Collision rectangles 33 24
+groundshade (1024, 1856) range (143, 255)
+uppershade (1024, 980) range (143, 255)
+hall 44 objects 291726 triangles 22.091432 MB 141 materials
+game/models/hall.gltf identical
+game/models/hall.bin identical
+game/hall_data.json identical
+game/upper.json identical
+Step 3 / Generate an independent release
+./tmp/portable.mUTKsg/dist/Huangchao.app: replacing existing signature
+./tmp/portable.mUTKsg/dist/Huangchao.app: valid on disk
+./tmp/portable.mUTKsg/dist/Huangchao.app: satisfies its Designated Requirement
+272M	./tmp/portable.mUTKsg/dist/Huangchao.app
+Step 4 / Replay input checks in this copy
+CHECK_END 2 true
+RESET (3.76, 7.52) legal true
+PORTABLE_REBUILD_OK

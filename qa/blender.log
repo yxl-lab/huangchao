@@ -1,0 +1,59 @@
+03:56:50 | INFO: Data are loaded, start creating Blender stuff
+03:56:50 | INFO: Blender create Mesh node Foundation
+03:56:50 | INFO: Blender create Mesh node Paint_and_lime
+03:56:50 | INFO: Blender create Mesh node Door0
+03:56:50 | INFO: Blender create Mesh node Door1
+03:56:50 | INFO: Blender create Mesh node Swimming_pool_structure
+03:56:50 | INFO: Blender create Mesh node Front_Entrance
+03:56:50 | INFO: Blender create Mesh node DoorFront0
+03:56:50 | INFO: Blender create Mesh node DoorFront1
+03:56:50 | INFO: Blender create Mesh node Loft_shell
+03:56:50 | INFO: Blender create Mesh node Balustrade
+03:56:50 | INFO: Blender create Mesh node Fluted_side_drapes
+03:56:50 | INFO: Blender create Mesh node Curtain_wings
+03:56:50 | INFO: Blender create Mesh node Slatted_benches
+03:56:50 | INFO: Blender create Mesh node Concessions_left_behind
+03:56:50 | INFO: Blender create Mesh node Tape_libraries
+03:56:50 | INFO: Blender create Mesh node Falls_wall
+03:56:50 | INFO: Blender create Mesh node Playback_station
+03:56:50 | INFO: Blender create Mesh node Phosphor
+03:56:50 | INFO: Blender create Mesh node Power_cords
+03:56:50 | INFO: Blender create Mesh node Tea
+03:56:50 | INFO: Blender create Mesh node Fan
+03:56:50 | INFO: Blender create Mesh node Blades9
+03:56:50 | INFO: Blender create Mesh node Blades12
+03:56:50 | INFO: Blender create Mesh node Porch
+03:56:50 | INFO: Blender create Mesh node Roadster_672_-60_2
+03:56:50 | INFO: Blender create Mesh node Distant_streets
+03:56:51 | INFO: Blender create Mesh node vshop_counter
+03:56:51 | INFO: Blender create Mesh node vshop_rental_shelves
+03:56:51 | INFO: Blender create Mesh node old_sockets
+03:56:51 | INFO: Blender create Mesh node Stairwell
+03:56:51 | INFO: Blender create Mesh node Wear
+03:56:51 | INFO: Blender create Mesh node Bench_life
+03:56:51 | INFO: Blender create Mesh node Playback_media
+03:56:51 | INFO: Blender create Mesh node Playback_controls
+03:56:51 | INFO: Blender create Mesh node Tea_used
+03:56:51 | INFO: Blender create Mesh node Loft_01_curtains
+03:56:51 | INFO: Blender create Mesh node Loft_03_bedframe
+03:56:51 | INFO: Blender create Mesh node Loft_07_desk
+03:56:51 | INFO: Blender create Mesh node Loft_08_radio
+03:56:51 | INFO: Blender create Mesh node Loft_09_supper
+03:56:51 | INFO: Blender create Mesh node Loft_10_washstand
+03:56:51 | INFO: Blender create Mesh node Loft_12_hooks
+03:56:51 | INFO: Blender create Mesh node Loft_14_wardrobe
+03:56:51 | INFO: Blender create Mesh node Loft_17_calendar
+03:56:51 | INFO: glTF import finished in 1.26s
+./src/scene.py:185: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes=True
+./src/scene.py:276: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes=True
+Info: No new files have been packed
+Info: Saved as "皇朝录像厅.blend"
+Saved ./blender/皇朝录像厅.blend 44 meshes 14 cameras
+00:14.067  render           | Saved: './qa/cycles_hall.png'
+00:26.252  render           | Saved: './qa/cycles_reverse.png'
+00:39.830  render           | Saved: './qa/cycles_loft.png'
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

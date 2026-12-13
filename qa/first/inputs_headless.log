@@ -1,0 +1,23 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+LIGHTS screen=true fans=2 doors=4 emissive=["sign5", "lampTube", "orangebulb", "LED", "amber"]
+BOOT  (1920.0, 1080.0) scale 1.0 ["check", "input"]
+PASS W advances, displacement (0.005215, 0.543975)
+PASS S returns
+PASS D strafe
+PASS A returns
+PASS mouse interrupts tour and turns view
+PASS stairs up (6.961, 7.135489)
+PASS stairs down (6.961, 0.438)
+PASS closed shopfront blocks motion
+PASS do not swing door through visitor
+PASS front door opens after stepping back
+PASS walk in from porch (3.63, 1.057999)
+PASS movement stands up
+PASS fast mode
+PASS quality mode
+INPUTS_END failed=false
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+     at: cleanup (core/object/object.cpp:2514)
+ERROR: 5 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:795)

@@ -1,0 +1,166 @@
+extends Node3D
+var env=Environment.new()
+var film=ShaderMaterial.new()
+var fans=[]
+var leaves=[]
+var fill=[]
+var tubes=[]
+var screen
+var upper
+var sun
+var lamp
+var tea
+var warm=false
+var show=true
+var high=true
+var day=false
+var t=0.
+var halllights=[]
+var roomlights=[]
+var movie_mesh
+var shader_list={}
+func omni(p,e,r,c,shadow=false):
+ var n=OmniLight3D.new()
+ add_child(n)
+ n.position=Vector3(p[0],p[2],-p[1])
+ n.light_color=Color(c)
+ n.light_energy=e
+ n.omni_range=r
+ n.omni_attenuation=1.39
+ n.shadow_enabled=shadow
+ n.shadow_bias=.035
+ n.shadow_normal_bias=.54
+ n.shadow_blur=2.1
+ n.light_size=.03
+ n.light_specular=.4
+ n.light_volumetric_fog_energy=1.
+ if p[1]>7:halllights.append(n)
+ elif p[2]>3.4:roomlights.append(n)
+ return n
+func floor_skin(upper_level):
+ var m=ShaderMaterial.new()
+ m.shader=preload("res://tile.gdshader")
+ var key="floor" if upper_level else "concrete"
+ for a in [["surface",""],["bump","_n"],["wear","_r"]]:
+  m.set_shader_parameter(a[0],load("res://models/"+key+a[1]+".jpg"))
+ m.set_shader_parameter("baked",load("res://models/"+("uppershade" if upper_level else "groundshade")+".png"))
+ m.set_shader_parameter("depth",7.65 if upper_level else 14.5)
+ return m
+func setup(town):
+ var world=WorldEnvironment.new()
+ add_child(world)
+ world.environment=env
+ env.background_mode=Environment.BG_SKY
+ env.sky=Sky.new()
+ var sky=ProceduralSkyMaterial.new()
+ sky.sky_top_color=Color("3b5b81")
+ sky.sky_horizon_color=Color("f0b582")
+ sky.ground_horizon_color=Color("b3917a")
+ sky.ground_bottom_color=Color("51453b")
+ env.sky.sky_material=sky
+ env.ambient_light_source=Environment.AMBIENT_SOURCE_COLOR
+ env.ambient_light_color=Color("d6d5d2")
+ env.ambient_light_energy=.205
+ env.reflected_light_source=Environment.REFLECTION_SOURCE_SKY
+ env.tonemap_mode=Environment.TONE_MAPPER_FILMIC
+ env.tonemap_white=4.0
+ env.tonemap_exposure=1.13
+ env.ssao_enabled=true
+ env.ssao_radius=.77
+ env.ssao_intensity=3.95
+ env.ssao_power=1.67
+ env.ssao_light_affect=.52
+ env.ssao_ao_channel_affect=.48
+ env.glow_enabled=true
+ env.glow_intensity=.335
+ env.glow_bloom=.034
+ env.glow_hdr_threshold=1.03
+ env.glow_strength=.83
+ env.fog_enabled=true
+ env.fog_density=.0045
+ env.fog_light_color=Color("967965")
+ env.fog_light_energy=.53
+ sun=DirectionalLight3D.new()
+ add_child(sun)
+ sun.look_at(Vector3(-.35,-.342,-1.),Vector3.UP)
+ sun.light_color=Color("ffcd93")
+ sun.light_energy=1.8
+ sun.shadow_enabled=true
+ sun.shadow_bias=.021
+ sun.shadow_normal_bias=.61
+ sun.directional_shadow_max_distance=27
+ sun.directional_shadow_mode=DirectionalLight3D.SHADOW_PARALLEL_2_SPLITS
+ sun.directional_shadow_blend_splits=true
+ sun.shadow_blur=1.36
+ screen=omni([3.825,13.26,1.35],.738,3.16,"81ccf5")
+ screen.light_specular=.08
+ for y in [7.02,10.34,13.26]:
+  for x in [2.02,5.69]:
+   var b=omni([x,y,2.46 if y<7.5 else 2.96],.68,4.13,"fff0c7")
+   b.light_specular=.043
+   tubes.append(b)
+ fill=[omni([.8,10.08,1.89],2.12,5.76,"ff9f4f",true),omni([7.2,11.81,1.56],1.72,4.78,"ff9349",true),omni([6.847,7.77,1.84],1.84,4.3,"ffab59"),omni([1.65,6.9,1.71],.52,3.38,"ffc271")]
+ for b in fill:b.light_specular=.11
+ lamp=omni([3.734,2.64,2.422],2.19,4.82,"ffbc6d",true)
+ tea=omni([2.044,2.426,1.862],.68,2.67,"ffda97")
+ omni([3.485,.491,1.97],.82,3.54,"f8ddab")
+ omni([3.947,-1.74,2.578],1.26,4.83,"ffac62")
+ omni([7.04,3.663,4.67],1.53,4.69,"ffc282")
+ omni([5.07,6.387,5.58],1.12,3.58,"ffbb6c")
+ upper=omni([2.483,2.676,5.437],1.78,4.96,"ffc272",true)
+ omni([2.91,.554,4.893],.97,4.76,"b9d5e4")
+ film.shader=preload("res://film.gdshader")
+ var floors=[floor_skin(false),floor_skin(true)]
+ for n in town.get_children():
+  if not n is MeshInstance3D:continue
+  var id=String(n.name)
+  if id.begins_with("Door"):
+   var front=id.begins_with("DoorFront")
+   var s=1 if id.ends_with("0") else -1
+   var pivot=Vector3(3.74-s*.82,0,.035) if front else Vector3(3.77-s*.738,0,-5.42)
+   leaves.append([n,n.transform,pivot,s,1 if front else 0])
+  if id.begins_with("Blades"):fans.append([n,n.transform,Vector3(3.771,3.2,-8.83 if id=="Blades9" else -11.893)])
+  for j in n.mesh.get_surface_count():
+   var m=n.mesh.surface_get_material(j)
+   if not m is BaseMaterial3D:continue
+   var key=String(m.resource_name)
+   m.texture_filter=BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC
+   if key=="CRTimage":
+    n.set_surface_override_material(j,film)
+    movie_mesh=n
+   if key=="floorUp" or key=="floorMain":n.set_surface_override_material(j,floors[int(key=="floorUp")])
+   if key=="lampTube" or key=="amber" or key=="orangebulb" or key=="LED" or key=="sign5":
+    m.emission_enabled=true
+    m.emission=Color("fff1d6") if key=="lampTube" else Color("ff8228") if key!="sign5" else Color("690a01")
+    m.emission_energy_multiplier=3.43 if key=="lampTube" else 2.88 if key=="orangebulb" else 1.58
+    shader_list[key]=m
+   if key in ["smokeglass","bottle"]:
+    m.transparency=BaseMaterial3D.TRANSPARENCY_ALPHA
+    m.metallic_specular=.067
+   if key=="smokeglass":m.albedo_color=Color(.68,.75,.72,.115)
+ print("LIGHTS screen=",movie_mesh!=null," fans=",fans.size()," doors=",leaves.size()," emissive=",shader_list.keys())
+func mode(value):
+ warm=value
+ for b in tubes:b.light_energy=.118 if warm else .68
+ if shader_list.has("lampTube"):shader_list["lampTube"].emission_energy_multiplier=.13 if warm else 3.43
+func set_quality(v):
+ high=v
+ env.ssao_enabled=v
+ env.glow_enabled=v
+ sun.shadow_enabled=v
+ fill[0].shadow_enabled=v
+ fill[1].shadow_enabled=v
+ lamp.shadow_enabled=v
+ upper.shadow_enabled=v
+func pivot(a,angle):
+ var r=Basis(Vector3.UP,angle)
+ var o=a[1]
+ a[0].transform=Transform3D(r*o.basis,a[2]+r*(o.origin-a[2]))
+func update(dt,angles,eye):
+ t+=dt
+ for a in leaves:pivot(a,angles[a[4]]*a[3]*(-1 if a[4]==1 else 1))
+ for a in fans:pivot(a,t*2.4)
+ for a in halllights:a.visible=eye.y<3.52 and eye.z< -2.04
+ for a in roomlights:a.visible=eye.y>2.27
+ screen.light_energy=(.777+.052*sin(t*3.22)+.033*sin(t*11.66)) if show else 0.
+ film.set_shader_parameter("on",1. if show else 0.)

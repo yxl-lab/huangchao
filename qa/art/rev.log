@@ -1,0 +1,15 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+Metal 3.2 - Forward+ - Using Device #0: Apple - Apple M1 (Apple7)
+
+LIGHTS screen=true fans=2 doors=4 emissive=["sign5", "lampTube", "orangebulb", "LED", "amber"]
+BOOT Apple M1 (Apple7) (1920.0, 1080.0) scale 1.0 ["shots", "./qa/art/rev", "hall", "reverse", "glass", "tapes", "entrance", "stairs", "landing", "loft"]
+WARNING: Metal does not support LOD bias for samplers.
+     at: sampler_create (drivers/metal/rendering_device_driver_metal.mm:771)
+SHOT hall (1920.0, 1080.0) legal true
+SHOT reverse (1920.0, 1080.0) legal true
+SHOT glass (1920.0, 1080.0) legal true
+SHOT tapes (1920.0, 1080.0) legal true
+SHOT entrance (1920.0, 1080.0) legal true
+SHOT stairs (1920.0, 1080.0) legal true
+SHOT landing (1920.0, 1080.0) legal true
+SHOT loft (1920.0, 1080.0) legal true

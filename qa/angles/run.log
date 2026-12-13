@@ -1,0 +1,17 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+Metal 3.2 - Forward+ - Using Device #0: Apple - Apple M1 (Apple7)
+
+ANGLES_BEGIN seed=19971018 coordinates=Blender_XYZ_m output=./qa/angles
+LIGHTS screen=true fans=2 doors=4 emissive=["sign5", "lampTube", "orangebulb", "LED", "amber"]
+BOOT Apple M1 (Apple7) (1920.0, 1080.0) scale 1.0 ["shots", "./qa/angles"]
+WARNING: Metal does not support LOD bias for samplers.
+     at: sampler_create (drivers/metal/rendering_device_driver_metal.mm:771)
+ANGLE 01_hall_chairs layer=0 anchor=3 attempts=1 eye_xyz=(4.090137, 12.20493, 1.58) aim_xyz=(5.843426, 9.239202, 0.941968) yaw_deg=-149.409104018465 pitch_deg=-10.4919372538739 fov_deg=58.0 pixels=(1920, 1080) legal=true
+ANGLE 02_hall_shelves layer=0 anchor=7 attempts=1 eye_xyz=(6.264986, 6.842409, 1.58) aim_xyz=(5.625706, 5.93986, 1.229011) yaw_deg=144.689866773715 pitch_deg=-17.6065679443246 fov_deg=58.0 pixels=(1920, 1080) legal=true
+ANGLE 03_stairs_up layer=1 anchor=14 attempts=1 eye_xyz=(6.999895, 3.229146, 3.150927) aim_xyz=(7.173695, 6.137101, 4.563061) yaw_deg=-3.4203226679292 pitch_deg=25.8615823865262 fov_deg=58.0 pixels=(1920, 1080) legal=true
+ANGLE 04_stairs_down layer=1 anchor=14 attempts=1 eye_xyz=(7.073331, 3.712023, 3.465144) aim_xyz=(6.600663, 1.246605, 0.656333) yaw_deg=169.146984681968 pitch_deg=-48.2118840490592 fov_deg=58.0 pixels=(1920, 1080) legal=true
+ANGLE 05_foyer_counter layer=0 anchor=10 attempts=1 eye_xyz=(2.33856, 1.777672, 1.58) aim_xyz=(1.522075, 2.471673, 1.109978) yaw_deg=49.6358896985477 pitch_deg=-23.6834828715333 fov_deg=58.0 pixels=(1920, 1080) legal=true
+ANGLE 06_foyer_doors layer=0 anchor=9 attempts=1 eye_xyz=(5.043837, 2.899603, 1.58) aim_xyz=(2.928145, 0.019443, 1.622823) yaw_deg=143.699953796926 pitch_deg=0.68653529048507 fov_deg=58.0 pixels=(1920, 1080) legal=true
+ANGLE 07_loft_desk layer=2 anchor=20 attempts=1 eye_xyz=(2.680543, 1.845175, 4.98) aim_xyz=(3.692896, 0.602071, 4.228992) yaw_deg=-140.841492308519 pitch_deg=-25.1007846903514 fov_deg=58.0 pixels=(1920, 1080) legal=true
+ANGLE 08_loft_table layer=2 anchor=18 attempts=1 eye_xyz=(5.015658, 3.248578, 4.98) aim_xyz=(4.146707, 2.394607, 4.290882) yaw_deg=134.501833664319 pitch_deg=-29.4934842512617 fov_deg=58.0 pixels=(1920, 1080) legal=true
+ANGLES_END count=8 seed=19971018

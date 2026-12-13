@@ -39,6 +39,13 @@
 
 ### 从源码制作发行包
 
+推荐使用 [main 分支](https://github.com/yxl-lab/huangchao/archive/refs/heads/main.zip)。本分支已关闭编辑器并行资源导入，防止首次同时导入两个字体时发生崩溃。使用 GitHub 自动生成的 v1.0.2 标签快照时，在首次打开前把下面两行加入 game/project.godot 末尾。
+
+```ini
+[editor]
+import/use_multiple_threads=false
+```
+
 常规开发只需 Godot 4.5.1。用编辑器导入 game/project.godot，等待导入完成即可按 F5。macOS 打包还要有 lipo、codesign、unzip 和匹配的模板。命令行工具、编辑器与导出模板不会自动安装。
 
 GitHub 发行页自动提供源码压缩包，不含已签名应用、编辑器、缓存和商业剧集画面。已带导入用全部模型与贴图，可以从导入步骤开始。在独立目录下可放在本级 tools，也可指定 GD、TEMPLATE、PY、BL、FF 的完整路径。工具来源为 [Godot 4.5.1 官方发布](https://github.com/godotengine/godot/releases/tag/4.5.1-stable)。使用 macOS universal 编辑器和同版导出包内 templates/macos.zip。核验文件见 tools。导出只使用发行版 arm64 部分。

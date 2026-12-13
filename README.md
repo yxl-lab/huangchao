@@ -72,6 +72,8 @@
 
 ## 从源码运行和编辑
 
+请使用 [main 分支源码](https://github.com/yxl-lab/huangchao/archive/refs/heads/main.zip)，其中已修正 Godot 首次并行导入中文字体可能引起的崩溃。
+
 使用 **Godot 4.5.1** 导入 `game/project.godot`，等待资源导入后按 **F5**。仓库已带模型、贴图、音频和字体，无需先生成素材。主场景启动后才会实例化 glTF。在 Mac 上将 Godot.app 放进「应用程序」后，也可在终端运行以下命令。
 
 ```bash

@@ -42,3 +42,9 @@ python3 src/diagnostics.py release/release_fast
 ## 分发
 
 [发行包](https://github.com/yxl-lab/huangchao/releases/tag/v1.0.2)使用本地 ad hoc 签名，未经 Apple 公证。已通过 ZIP 完整性、解压后签名和资源文件比对。下载后按 [BUILD.md](../../BUILD.md) 校验 [ZIP 的 SHA-256](APP-SHA256.txt)。包中 Huangchao.pck 的 SHA-256 为 `d9b637ae6771c8c1b6e6db927348b191518d021f11cb311e71c37116b4bc2a6f`。
+
+## 全新源码副本的导入验证
+
+在没有 Godot 缓存的独立克隆上，Godot 4.5.1 第一次并行导入两个动态字体时曾在 ResourceImporterDynamicFont 崩溃。主分支已将 `game/project.godot` 的 `editor/import/use_multiple_threads` 设为 false。用空缓存重新导入后，资源校验、14 项模拟输入、导出、签名和打包版两圈动作测试均通过。
+
+这是编辑器导入设置的修正。与 v1.0.2 发行包对照，重建的 PCK 共 201 个条目，200 个内容摘要匹配，差异仅在记录设置的 project.binary。已下载的 Mac 应用不需要此修改。使用旧标签源码时，可在首次导入前按 [构建说明](../../BUILD.md#从源码制作发行包)调整。
